@@ -1,0 +1,15 @@
+{
+  "questions": 1500,
+  "stations": 5,
+  "modes": 15,
+  "guideSteps": 8,
+  "hints": 8,
+  "missing": [],
+  "checks": [
+    "Original English, IDs, keys and assignments retained",
+    "Every numerical token in each question retained in order",
+    "Four parallel options per language",
+    "All five scenarios, objectives, discussions, dialogues and completions translated",
+    "Guide answer indices and options aligned"
+  ]
+}

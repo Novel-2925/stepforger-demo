@@ -1,0 +1,443 @@
+{
+  "world:intro": {
+    "title": "The Community Fair Challenge",
+    "titleFil": "Ang Hamon sa Pagdiriwang ng Komunidad",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Hi, builder! Welcome to StepForger! A community celebration is coming to Maglambing, Tagbina!",
+        "fil": "Kumusta, builder! Maligayang pagdating sa StepForger! Malapit na ang pagdiriwang ng komunidad sa Maglambing, Tagbina!"
+      },
+      {
+        "speaker": "student",
+        "en": "A community celebration? That sounds exciting!",
+        "fil": "Pagdiriwang ng komunidad? Mukhang masaya iyan!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Families, teachers, community workers, and volunteers need help preparing supplies and checking their plans.",
+        "fil": "Kailangan ng mga pamilya, guro, kawani ng komunidad, at boluntaryo ng tulong sa paghahanda ng mga kagamitan at pagsuri ng mga plano."
+      },
+      {
+        "speaker": "student",
+        "en": "How can I help?",
+        "fil": "Paano ako makatutulong?"
+      },
+      {
+        "speaker": "forge",
+        "en": "We will visit five places. Read each situation, find what is known and what we need to find, plan, solve, and check!",
+        "fil": "Bibisita tayo sa limang lugar. Basahin ang bawat sitwasyon, alamin ang mga detalye at ang hinahanap, magplano, lumutas, at magsuri!"
+      },
+      {
+        "speaker": "student",
+        "en": "Let's begin!",
+        "fil": "Magsimula na tayo!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Our first destination is Home. Nanay Rosa needs help organizing family supplies and a small budget!",
+        "fil": "Una nating pupuntahan ang Bahay. Kailangan ni Nanay Rosa ng tulong sa pag-aayos ng mga kagamitan ng pamilya at maliit na badyet!"
+      }
+    ]
+  },
+  "home:intro": {
+    "title": "Preparing the Family Supplies",
+    "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Good morning! Our family is preparing supplies for the community celebration. I have a list of things to buy, quantities to organize, and money to manage.",
+        "fil": "Magandang umaga! Naghahanda ang pamilya natin ng mga kagamitan para sa pagdiriwang ng komunidad. May listahan ako ng mga bibilhin, dami ng aayusin, at perang gagastusin."
+      },
+      {
+        "speaker": "npc",
+        "en": "The list is confusing. Can you help me check the totals before we leave?",
+        "fil": "Nakalilito ang listahan. Matutulungan mo ba akong suriin ang mga kabuuan bago tayo umalis?"
+      },
+      {
+        "speaker": "student",
+        "en": "Yes, Nanay Rosa. Let us look at the list together!",
+        "fil": "Opo, Nanay Rosa. Tingnan po natin nang magkasama ang listahan!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Every good plan begins by understanding the problem. Let’s read the list, find the important information, and solve it one step at a time.",
+        "fil": "Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang."
+      }
+    ]
+  },
+  "home:mode:easy": {
+    "title": "Preparing the Family Supplies",
+    "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Let’s start with simple totals. Look for the numbers in the story and decide whether you need to add, subtract, multiply, or divide.",
+        "fil": "Magsimula tayo sa mga simpleng kabuuan. Hanapin ang mga bilang sa problema at alamin kung kailangang magdagdag, magbawas, magparami, o maghati."
+      }
+    ]
+  },
+  "home:mode:normal": {
+    "title": "Preparing the Family Supplies",
+    "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Some tasks need more than one step. Work out what must be found first, then use that result to solve the next part.",
+        "fil": "May mga gawaing nangangailangan ng higit sa isang hakbang. Alamin kung ano ang unang dapat hanapin, saka gamitin ang sagot upang lutasin ang susunod na bahagi."
+      }
+    ]
+  },
+  "home:mode:hard": {
+    "title": "Preparing the Family Supplies",
+    "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "The family is counting on you to check the whole plan. Pay attention to money, quantities, and whether your answer makes sense.",
+        "fil": "Umaasa ang pamilya sa iyo upang suriin ang buong plano. Bigyang-pansin ang pera, dami, at kung makatuwiran ang iyong sagot."
+      }
+    ]
+  },
+  "home:completion": {
+    "title": "Station complete!",
+    "titleFil": "Tapos na ang istasyon!",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Thank you! Our family has checked the supply list and is ready to prepare.",
+        "fil": "Salamat! Nasuri na ng pamilya natin ang listahan ng mga kagamitan at handa na tayong maghanda."
+      },
+      {
+        "speaker": "student",
+        "en": "We did it together!",
+        "fil": "Nagawa natin ito nang sama-sama!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Here is a note pointing to the school. Ma'am Santos needs our help organizing the class donations!",
+        "fil": "May mensahe tayo para sa paaralan. Kailangan ni Ma'am Santos ng tulong sa pag-aayos ng mga donasyon ng klase!"
+      }
+    ]
+  },
+  "school:intro": {
+    "title": "Organizing the Class Contribution",
+    "titleFil": "Pag-aayos ng Ambag ng Klase",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Our teacher and classmates are collecting supplies for the community celebration. Some bring notebooks, others bring food, and we are collecting money too.",
+        "fil": "Nangongolekta ang ating guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May nagdadala ng kuwaderno, may pagkain, at nangongolekta rin tayo ng pera."
+      },
+      {
+        "speaker": "npc",
+        "en": "Can you help us organize the donations? We need to know how many items we have and how much money the class has collected.",
+        "fil": "Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman ang dami ng mga bagay at ang perang nakolekta ng klase."
+      },
+      {
+        "speaker": "student",
+        "en": "I'll help check the donations before they are delivered, Ma'am Santos!",
+        "fil": "Tutulong po akong suriin ang mga donasyon bago ihatid ang mga ito, Ma'am Santos!"
+      },
+      {
+        "speaker": "forge",
+        "en": "We need an accurate count and a clear summary. Read the list carefully, plan your steps, and check your work.",
+        "fil": "Kailangan natin ng tamang bilang at malinaw na buod. Basahing mabuti ang listahan, planuhin ang mga hakbang, at suriin ang iyong ginawa."
+      }
+    ]
+  },
+  "school:mode:easy": {
+    "title": "Organizing the Class Contribution",
+    "titleFil": "Pag-aayos ng Ambag ng Klase",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Count the donations carefully. Use the information in each question to find a total or a difference.",
+        "fil": "Bilangin nang mabuti ang mga donasyon. Gamitin ang impormasyon sa bawat tanong upang hanapin ang kabuuan o diperensiya."
+      }
+    ]
+  },
+  "school:mode:normal": {
+    "title": "Organizing the Class Contribution",
+    "titleFil": "Pag-aayos ng Ambag ng Klase",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Now combine information from the donation list. You may need to calculate one amount before you can find the final total.",
+        "fil": "Pagsamahin ngayon ang impormasyon mula sa listahan ng mga donasyon. Maaaring kailanganin mong kwentahin muna ang isang halaga bago hanapin ang huling kabuuan."
+      }
+    ]
+  },
+  "school:mode:hard": {
+    "title": "Organizing the Class Contribution",
+    "titleFil": "Pag-aayos ng Ambag ng Klase",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "The class needs an accurate report. Check each step and make sure your result fits the quantities and money collected.",
+        "fil": "Kailangan ng klase ng tamang ulat. Suriin ang bawat hakbang at tiyaking tugma ang iyong sagot sa dami ng mga kagamitan at perang nalikom."
+      }
+    ]
+  },
+  "school:completion": {
+    "title": "Station complete!",
+    "titleFil": "Tapos na ang istasyon!",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Thank you! Our class report is correct. We can send the supplies to the barangay hall.",
+        "fil": "Salamat! Tama na ang ulat ng klase. Maaari na nating ipadala ang mga kagamitan sa bulwagan ng barangay."
+      },
+      {
+        "speaker": "student",
+        "en": "We did it together!",
+        "fil": "Nagawa natin ito nang sama-sama!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Our next destination is the Barangay Hall. Kapitan Ramon and the volunteers are preparing the event!",
+        "fil": "Susunod nating pupuntahan ang Bulwagan ng Barangay. Inihahanda ni Kapitan Ramon at ng mga boluntaryo ang pagdiriwang!"
+      }
+    ]
+  },
+  "barangay:intro": {
+    "title": "Planning the Community Event",
+    "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Our volunteers are preparing tables, food packs, decorations, and activity materials for the community celebration.",
+        "fil": "Naghahanda ang ating mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain sa pagdiriwang ng komunidad."
+      },
+      {
+        "speaker": "npc",
+        "en": "We have lists from the home and school. We need a careful planner. Please check the totals and help us use our supplies wisely.",
+        "fil": "May mga listahan tayo mula sa bahay at paaralan. Kailangan natin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang mga kagamitan."
+      },
+      {
+        "speaker": "student",
+        "en": "I can help combine the quantities and expenses, Kapitan Ramon!",
+        "fil": "Tutulong po akong pagsamahin ang mga dami at gastusin, Kapitan Ramon!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Let us plan the expenses, distribute supplies fairly, and check the event budget one step at a time.",
+        "fil": "Planuhin natin ang mga gastusin, ipamahagi nang patas ang mga kagamitan, at suriin ang badyet ng pagdiriwang nang paisa-isang hakbang."
+      }
+    ]
+  },
+  "barangay:mode:easy": {
+    "title": "Planning the Community Event",
+    "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Start by finding the total number of items or the total cost. Read the units and prices carefully.",
+        "fil": "Magsimula sa paghahanap ng kabuuang bilang ng mga gamit o kabuuang halaga. Basahing mabuti ang mga yunit at presyo."
+      }
+    ]
+  },
+  "barangay:mode:normal": {
+    "title": "Planning the Community Event",
+    "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "The plan includes several expenses. Calculate the subtotals first, then combine or subtract them to find the amount needed.",
+        "fil": "May ilang gastusin sa plano. Kwentahin muna ang halaga ng bawat bahagi, saka pagsamahin o ibawas ang mga ito upang hanapin ang halagang kailangan."
+      }
+    ]
+  },
+  "barangay:mode:hard": {
+    "title": "Planning the Community Event",
+    "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "The final plan must fit the budget and distribute supplies fairly. Use more than one operation when the situation requires it.",
+        "fil": "Dapat magkasya sa badyet ang huling plano at maipamahagi nang pantay ang mga kagamitan. Gumamit ng higit sa isang operasyon kung kailangan sa sitwasyon."
+      }
+    ]
+  },
+  "barangay:completion": {
+    "title": "Station complete!",
+    "titleFil": "Tapos na ang istasyon!",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "The plan is approved! Thank you for helping us use our supplies wisely.",
+        "fil": "Aprubado na ang plano! Salamat sa pagtulong na magamit nang wasto ang mga kagamitan."
+      },
+      {
+        "speaker": "student",
+        "en": "We did it together!",
+        "fil": "Nagawa natin ito nang sama-sama!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Let us join the volunteers going to the Church. Father Miguel needs help preparing the celebration area!",
+        "fil": "Sumama tayo sa mga boluntaryong pupunta sa Simbahan. Kailangan ni Father Miguel ng tulong sa paghahanda ng lugar ng pagdiriwang!"
+      }
+    ]
+  },
+  "church:intro": {
+    "title": "Arranging the Celebration Area",
+    "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Here near the church grounds, volunteers are arranging chairs and supplies at different tables for our community gathering.",
+        "fil": "Dito malapit sa simbahan, inaayos ng mga boluntaryo ang mga upuan at kagamitan sa iba’t ibang mesa para sa pagtitipon ng komunidad."
+      },
+      {
+        "speaker": "npc",
+        "en": "We are not sure whether the supplies will be enough. Can you help us finish the arrangement and check our calculations before everyone arrives?",
+        "fil": "Hindi pa natin tiyak kung sapat ang mga kagamitan. Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang mga kuwenta bago dumating ang lahat?"
+      },
+      {
+        "speaker": "student",
+        "en": "Yes, Father Miguel. Let us check what every group needs!",
+        "fil": "Opo, Father Miguel. Suriin po natin ang kailangan ng bawat pangkat!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Think about the rows and groups, the supplies available, and what will remain after sharing.",
+        "fil": "Isipin ang mga hanay at pangkat, ang mga kagamitang mayroon, at ang matitira pagkatapos mamahagi."
+      }
+    ]
+  },
+  "church:mode:easy": {
+    "title": "Arranging the Celebration Area",
+    "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Use the given number of chairs or supplies to calculate the total needed for each row or group.",
+        "fil": "Gamitin ang ibinigay na bilang ng mga upuan o kagamitan upang kwentahin ang kabuuang kailangan sa bawat hanay o pangkat."
+      }
+    ]
+  },
+  "church:mode:normal": {
+    "title": "Arranging the Celebration Area",
+    "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Plan the arrangement in steps: find the total first, then compare it with the number available.",
+        "fil": "Planuhin ang pag-aayos nang paisa-isang hakbang: hanapin muna ang kabuuan, saka ihambing ito sa bilang na mayroon."
+      }
+    ]
+  },
+  "church:mode:hard": {
+    "title": "Arranging the Celebration Area",
+    "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "There are several groups and limited supplies. Calculate carefully to find whether there is enough and what remains after distribution.",
+        "fil": "May ilang pangkat at limitado ang mga kagamitan. Kwentahing mabuti kung sapat ang mga ito at kung ano ang matitira pagkatapos ipamahagi."
+      }
+    ]
+  },
+  "church:completion": {
+    "title": "Station complete!",
+    "titleFil": "Tapos na ang istasyon!",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Thank you! Our volunteers have finished preparing the gathering area.",
+        "fil": "Salamat! Natapos na ng ating mga boluntaryo ang paghahanda ng lugar ng pagtitipon."
+      },
+      {
+        "speaker": "student",
+        "en": "We did it together!",
+        "fil": "Nagawa natin ito nang sama-sama!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Our final destination is Libuacan. Mang Isko needs help checking the last delivery!",
+        "fil": "Ang huli nating pupuntahan ay Libuacan. Kailangan ni Mang Isko ng tulong sa pagsuri ng huling paghahatid!"
+      }
+    ]
+  },
+  "libuacan:intro": {
+    "title": "Completing the Final Delivery",
+    "titleFil": "Pagkumpleto ng Huling Paghahatid",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "Welcome to Libuacan! The final delivery is here. Our volunteers need one last check of the delivered supplies and remaining funds.",
+        "fil": "Maligayang pagdating sa Libuacan! Narito na ang huling paghahatid. Kailangan ng ating mga boluntaryo ng huling pagsuri sa mga naihatid na kagamitan at natitirang pondo."
+      },
+      {
+        "speaker": "npc",
+        "en": "You have helped at every stop. Let’s carefully check the final numbers so we know everything is ready.",
+        "fil": "Nakatulong ka sa bawat lugar. Maingat nating suriin ang mga huling bilang upang matiyak na handa na ang lahat."
+      },
+      {
+        "speaker": "student",
+        "en": "I am ready, Mang Isko. Let us check the supplies and funds!",
+        "fil": "Handa na po ako, Mang Isko. Suriin po natin ang mga kagamitan at pondo!"
+      },
+      {
+        "speaker": "forge",
+        "en": "Take your time. Work through each part, then check whether your final answer makes sense.",
+        "fil": "Huwag magmadali. Gawin ang bawat bahagi, at pagkatapos ay suriin kung makatuwiran ang iyong huling sagot."
+      }
+    ]
+  },
+  "libuacan:mode:easy": {
+    "title": "Completing the Final Delivery",
+    "titleFil": "Pagkumpleto ng Huling Paghahatid",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Check the delivery quantities and calculate the totals needed to confirm that the supplies arrived.",
+        "fil": "Suriin ang dami ng mga naihatid at kwentahin ang mga kabuuan upang matiyak na dumating ang mga kagamitan."
+      }
+    ]
+  },
+  "libuacan:mode:normal": {
+    "title": "Completing the Final Delivery",
+    "titleFil": "Pagkumpleto ng Huling Paghahatid",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "Use information from more than one part of the delivery record. Find the subtotal first, then work out the remaining amount.",
+        "fil": "Gamitin ang impormasyon mula sa higit sa isang bahagi ng talaan ng paghahatid. Hanapin muna ang kabuuan ng isang bahagi, saka kwentahin ang natitirang dami o halaga."
+      }
+    ]
+  },
+  "libuacan:mode:hard": {
+    "title": "Completing the Final Delivery",
+    "titleFil": "Pagkumpleto ng Huling Paghahatid",
+    "turns": [
+      {
+        "speaker": "forge",
+        "en": "This is the final challenge. Combine several steps, track the quantities and money, and verify your result before submitting it.",
+        "fil": "Ito ang huling hamon. Pagsamahin ang ilang hakbang, subaybayan ang mga dami at pera, at suriin ang iyong sagot bago ito isumite."
+      }
+    ]
+  },
+  "libuacan:completion": {
+    "title": "Mission complete!",
+    "titleFil": "Tapos na ang misyon!",
+    "turns": [
+      {
+        "speaker": "npc",
+        "en": "The delivery is complete! The community celebration can begin. Thank you for using mathematics to help everyone!",
+        "fil": "Kumpleto na ang paghahatid! Maaari nang magsimula ang pagdiriwang ng komunidad. Salamat sa paggamit ng matematika upang tulungan ang lahat!"
+      },
+      {
+        "speaker": "student",
+        "en": "We did it together!",
+        "fil": "Nagawa natin ito nang sama-sama!"
+      },
+      {
+        "speaker": "forge",
+        "en": "You solved each challenge one step at a time. You are a true StepForger!",
+        "fil": "Nalutas mo ang bawat hamon nang paisa-isang hakbang. Isa kang tunay na StepForger!"
+      }
+    ]
+  }
+}

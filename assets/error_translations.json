@@ -1,0 +1,21 @@
+{
+  "Cannot reach the StepForger server. Check your connection and try again.": "Hindi makakonekta sa StepForger server. Suriin ang koneksyon at subukan muli.",
+  "Please log in as a teacher.": "Mag-log in bilang guro.",
+  "Your session expired. Please log in again.": "Nag-expire ang sesyon. Mag-log in muli.",
+  "Username must be at least 3 characters.": "Kailangang may hindi bababa sa 3 titik ang username.",
+  "Password must be at least 6 characters.": "Kailangang may hindi bababa sa 6 na karakter ang password.",
+  "That teacher username is already taken. Try logging in or pick another.": "May gumagamit na ng username na iyon. Mag-log in o pumili ng iba.",
+  "Incorrect username or password.": "Mali ang username o password.",
+  "Enter a student name to continue.": "Ilagay ang pangalan ng mag-aaral upang magpatuloy.",
+  "Choose Male or Female.": "Pumili ng lalaki o babae.",
+  "Choose an avatar.": "Pumili ng avatar.",
+  "Student profile not found.": "Hindi makita ang profile ng mag-aaral.",
+  "Something went wrong.": "Nagkaroon ng problema. Subukan muli.",
+  "Could not load student progress.": "Hindi makuha ang progreso ng mag-aaral.",
+  "Teacher sign-in failed.": "Hindi makapag-log in ang guro.",
+  "Could not restore teacher sign-in.": "Hindi maibalik ang sesyon ng guro.",
+  "Could not check that name. Try again.": "Hindi masuri ang pangalang iyon. Subukan muli.",
+  "Could not save the student profile. Please try again.": "Hindi ma-save ang profile ng mag-aaral. Subukan muli.",
+  "Could not restore student progress.": "Hindi maibalik ang progreso ng mag-aaral.",
+  "Progress sync failed.": "Hindi na-sync ang progreso."
+}

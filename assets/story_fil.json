@@ -1,0 +1,117 @@
+{
+  "home": {
+    "title": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "objective": "Tulungan ang pamilya na ayusin ang mga kagamitan at maliit na badyet bago maghatid ng mga gamit para sa pagdiriwang ng komunidad.",
+    "scenario": "Isang umaga, naghahanda ang pamilya ng mag-aaral ng mga kagamitan para sa nalalapit na pagdiriwang ng komunidad. May listahan ang isang kapamilya ng mga bibilhin, dami ng mga aayusin, at perang gagastusin. Nakalilito ang listahan, kaya kailangan ng pamilya ng tulong sa pagsuri ng mga kabuuan bago umalis. Lumitaw si Forge at nagsabi, “Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang.”",
+    "opening": "Kailangan natin ng tatlong supot ng bigas. Nagkakahalaga ng ₱48 ang bawat supot. Matutulungan mo ba akong hanapin ang kabuuang halaga?",
+    "forge": "Ano ang alam natin?",
+    "modes": {
+      "easy": "Magsimula tayo sa mga simpleng kabuuan. Hanapin ang mga bilang sa problema at alamin kung kailangang magdagdag, magbawas, magparami, o maghati.",
+      "normal": "May mga gawaing nangangailangan ng higit sa isang hakbang. Alamin kung ano ang unang dapat hanapin, saka gamitin ang sagot upang lutasin ang susunod na bahagi.",
+      "hard": "Umaasa ang pamilya sa iyo upang suriin ang buong plano. Bigyang-pansin ang pera, dami, at kung makatuwiran ang iyong sagot."
+    },
+    "completion": "Sinuri ng pamilya ang listahan ng mga kagamitan at pinasalamatan ang mag-aaral sa pagtulong sa paghahanda. Nakatanggap ang mag-aaral ng isang sulat na nagtuturo sa paaralan, kung saan kailangan pa ng tulong para sa pagdiriwang.",
+    "dialogue": [
+      "Kailangan natin ng tatlong supot ng bigas. Nagkakahalaga ng ₱48 ang bawat supot. Matutulungan mo ba akong hanapin ang kabuuang halaga?",
+      "Ano ang alam natin?",
+      "May 3 supot, at ₱48 ang halaga ng bawat isa.",
+      "Magkakapareho ba ang presyo ng mga supot? Anong operasyon ang makatutulong upang hanapin ang halaga ng magkakapantay na pangkat?",
+      "Pagpaparami.",
+      "Tama! Kwentahin ang 3 na pinarami sa ₱48. Magkano ang kabuuan?",
+      "₱144.",
+      "Suriin natin: ₱48 at ₱48 at ₱48 ay katumbas ng ₱144. Mahusay!"
+    ]
+  },
+  "school": {
+    "title": "Pag-aayos ng Ambag ng Klase",
+    "objective": "Tulungan ang mga kaklase at guro na ayusin ang mga naibigay na kagamitan at kwentahin ang ambag ng klase.",
+    "scenario": "Sa paaralan, nangangalap ang guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May mga mag-aaral na nagdadala ng mga kuwaderno, may nagdadala ng pagkain, at nangangalap din ng pera ang klase. Kailangan ng guro ng tamang bilang at malinaw na buod bago ihatid ang mga kagamitan. Sinabi ng guro, “Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman kung ilang gamit ang mayroon tayo at magkano ang nalikom na pera ng klase.”",
+    "opening": "Nakalikom ang ating klase ng ₱1,250 noong Lunes at ₱1,875 noong Martes. Gumastos tayo ng ₱960 sa mga kagamitan. Magkano ang natira nating pera?",
+    "forge": "Kailangan ba muna nating hanapin ang kabuuang nalikom, o ibawas agad ang gastos? Bakit?",
+    "modes": {
+      "easy": "Bilangin nang mabuti ang mga donasyon. Gamitin ang impormasyon sa bawat tanong upang hanapin ang kabuuan o diperensiya.",
+      "normal": "Pagsamahin ngayon ang impormasyon mula sa listahan ng mga donasyon. Maaaring kailanganin mong kwentahin muna ang isang halaga bago hanapin ang huling kabuuan.",
+      "hard": "Kailangan ng klase ng tamang ulat. Suriin ang bawat hakbang at tiyaking tugma ang iyong sagot sa dami ng mga kagamitan at perang nalikom."
+    },
+    "completion": "Tiniyak ng guro na tama ang ulat ng klase. Ipinadala ng klase ang mga kagamitan sa bulwagan ng barangay, kung saan naghahanda ang mga boluntaryo para sa pagdiriwang.",
+    "dialogue": [
+      "Nakalikom ang ating klase ng ₱1,250 noong Lunes at ₱1,875 noong Martes. Gumastos tayo ng ₱960 sa mga kagamitan. Magkano ang natira nating pera?",
+      "Kailangan ba muna nating hanapin ang kabuuang nalikom, o ibawas agad ang gastos? Bakit?",
+      "Hanapin muna ang kabuuang nalikom.",
+      "Magaling ang iyong pag-iisip. Pagsamahin ang ₱1,250 at ₱1,875. Magkano ang makukuha mo?",
+      "₱3,125.",
+      "Ibawas ngayon ang ₱960 na ginastos sa mga kagamitan. Magkano ang natira?",
+      "₱2,165.",
+      "Tama! Pinagsama natin ang mga nalikom, saka ibinawas ang gastos. May natirang ₱2,165 ang klase."
+    ]
+  },
+  "barangay": {
+    "title": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "objective": "Tulungan ang mga boluntaryo sa komunidad na planuhin ang mga gastos, ipamahagi ang mga kagamitan, at gumawa ng simpleng badyet para sa pagdiriwang.",
+    "scenario": "Sa bulwagan ng barangay, naghahanda ang mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain. May ilang listahan ang tagapangasiwa mula sa bahay at paaralan, ngunit kailangang pagsamahin ang mga dami at gastos bago makagawa ng huling plano ang pangkat. Sinabi ng tagapangasiwa, “Kailangan namin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang ating mga kagamitan.”",
+    "opening": "Mayroon tayong ₱5,000 para sa mga dekorasyon. Nagkakahalaga ng ₱1,475 ang mga banderola at ₱1,860 ang iba pang dekorasyon. Magkano ang matitira sa ating badyet?",
+    "forge": "Ano ang dapat muna nating hanapin bago kwentahin ang matitira?",
+    "modes": {
+      "easy": "Magsimula sa paghahanap ng kabuuang bilang ng mga gamit o kabuuang halaga. Basahing mabuti ang mga yunit at presyo.",
+      "normal": "May ilang gastusin sa plano. Kwentahin muna ang halaga ng bawat bahagi, saka pagsamahin o ibawas ang mga ito upang hanapin ang halagang kailangan.",
+      "hard": "Dapat magkasya sa badyet ang huling plano at maipamahagi nang pantay ang mga kagamitan. Gumamit ng higit sa isang operasyon kung kailangan sa sitwasyon."
+    },
+    "completion": "Inaprubahan ng tagapangasiwa ang plano at pinasama ang mag-aaral sa isang pangkat ng mga boluntaryo papunta sa simbahan, kung saan kailangang ihanda ang lugar ng pagdiriwang.",
+    "dialogue": [
+      "Mayroon tayong ₱5,000 para sa mga dekorasyon. Nagkakahalaga ng ₱1,475 ang mga banderola at ₱1,860 ang iba pang dekorasyon. Magkano ang matitira sa ating badyet?",
+      "Ano ang dapat muna nating hanapin bago kwentahin ang matitira?",
+      "Ang kabuuang halaga ng mga dekorasyon.",
+      "Tama. Pagsamahin ang ₱1,475 at ₱1,860. Magkano ang kabuuan?",
+      "₱3,335.",
+      "Ibawas ngayon ang ₱3,335 mula sa ₱5,000. Magkano ang natira?",
+      "₱1,665.",
+      "Mahusay! Nagkakahalaga ng ₱3,335 ang mga dekorasyon, kaya may natirang ₱1,665 sa badyet."
+    ]
+  },
+  "church": {
+    "title": "Paghahanda ng Lugar ng Pagdiriwang",
+    "objective": "Tulungan ang mga boluntaryo na ayusin ang mga upuan at kagamitan at kwentahin ang mga dami para sa pagtitipon.",
+    "scenario": "Malapit sa bakuran ng simbahan, inaayos ng mga boluntaryo ang lugar ng pagtitipon ng komunidad. Kailangan nilang mag-ayos ng mga upuan, maglagay ng mga kagamitan sa iba't ibang mesa, at tiyaking matatanggap ng bawat pangkat ang kailangan nito. Nagsimula nang magbilang ang isang boluntaryo ngunit hindi siya tiyak kung sapat ang mga kagamitan. Nagtanong ang boluntaryo, “Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang aming mga kwenta bago dumating ang lahat?”",
+    "opening": "Kailangan natin ng 9 na hanay ng mga upuan na may 18 upuan sa bawat hanay. Paano natin mahahanap ang kabuuang bilang ng mga upuan?",
+    "forge": "Paulit-ulit ba nating idinaragdag ang parehong bilang, o naghahati tayo ng mga upuan nang pantay?",
+    "modes": {
+      "easy": "Gamitin ang ibinigay na bilang ng mga upuan o kagamitan upang kwentahin ang kabuuang kailangan sa bawat hanay o pangkat.",
+      "normal": "Planuhin ang pag-aayos nang paisa-isang hakbang: hanapin muna ang kabuuan, saka ihambing ito sa bilang na mayroon.",
+      "hard": "May ilang pangkat at limitado ang mga kagamitan. Kwentahing mabuti kung sapat ang mga ito at kung ano ang matitira pagkatapos ipamahagi."
+    },
+    "completion": "Natapos ng mga boluntaryo ang paghahanda ng lugar ng pagtitipon. Itinuro ni Forge ang Libuacan, ang huling pupuntahan, kung saan tutulong ang mag-aaral na suriin ang huling paghahatid at tapusin ang misyon para sa komunidad.",
+    "dialogue": [
+      "Kailangan natin ng 9 na hanay ng mga upuan na may 18 upuan sa bawat hanay. Paano natin mahahanap ang kabuuang bilang ng mga upuan?",
+      "Paulit-ulit ba nating idinaragdag ang parehong bilang, o naghahati tayo ng mga upuan nang pantay?",
+      "Paulit-ulit na pagdaragdag ng parehong bilang.",
+      "Tama. Mas mabilis na paraan ng pagdaragdag ng magkakapantay na pangkat ang pagpaparami. Ano ang 9 na pinarami sa 18?",
+      "162.",
+      "Tama! May 162 upuan. Paano mo masusuri ang sagot?",
+      "Idagdag ang 18 upuan nang siyam na beses, o suriin gamit ang pagpaparami.",
+      "Tama. Handa na ang mga upuan para sa pagtitipon!"
+    ]
+  },
+  "libuacan": {
+    "title": "Pagkumpleto ng Huling Paghahatid",
+    "objective": "Pagsamahin ang impormasyon mula sa paglalakbay, suriin ang huling mga kagamitan at gastos, at tapusin ang paghahanda para sa pagdiriwang ng komunidad.",
+    "scenario": "Dumating ang mag-aaral sa Libuacan dala ang huling ihahatid. Handa nang simulan ng mga boluntaryo ang pagdiriwang ng komunidad, ngunit kailangan pa nilang suriin sa huling pagkakataon ang mga naihatid na kagamitan at natitirang pondo. Sinabi ng tagapangasiwa, “Tumulong ka sa bawat pinuntahan mo. Suriin nating mabuti ang mga huling bilang upang matiyak na handa na ang lahat.” Ipinaalala ni Forge sa mag-aaral, “Huwag magmadali. Gawin ang bawat bahagi, saka suriin kung makatuwiran ang iyong huling sagot.”",
+    "opening": "Naghanda kami ng 950 pakete ng pagkain. Naghatid kami ng 375 noong umaga at 286 noong hapon. Ilang pakete ang natira?",
+    "forge": "Ano ang dapat muna nating hanapin?",
+    "modes": {
+      "easy": "Suriin ang dami ng mga naihatid at kwentahin ang mga kabuuan upang matiyak na dumating ang mga kagamitan.",
+      "normal": "Gamitin ang impormasyon mula sa higit sa isang bahagi ng talaan ng paghahatid. Hanapin muna ang kabuuan ng isang bahagi, saka kwentahin ang natitirang dami o halaga.",
+      "hard": "Ito ang huling hamon. Pagsamahin ang ilang hakbang, subaybayan ang mga dami at pera, at suriin ang iyong sagot bago ito isumite."
+    },
+    "completion": "Tiniyak ng tagapangasiwa na kumpleto ang paghahatid. Maaari nang magsimula ang pagdiriwang ng komunidad, at pinasalamatan ang mag-aaral sa paggamit ng matematika upang makatulong sa komunidad. Ipinagdiwang ni Forge ang pag-unlad ng mag-aaral: “Nalutas mo ang bawat hamon nang paisa-isang hakbang. Isa kang tunay na StepForger!”",
+    "dialogue": [
+      "Naghanda kami ng 950 pakete ng pagkain. Naghatid kami ng 375 noong umaga at 286 noong hapon. Ilang pakete ang natira?",
+      "Ano ang dapat muna nating hanapin?",
+      "Ang kabuuang bilang ng mga naihatid na pakete.",
+      "Pagsamahin ang 375 at 286. Ilan ang kabuuang naihatid?",
+      "661 pakete.",
+      "Ibawas ngayon ang 661 mula sa 950. Ilang pakete ang natira?",
+      "289 pakete.",
+      "Mahusay! Suriin natin: 661 na naihatid at 289 na natira ay katumbas ng 950. Tama ang bilang ng mga naihatid!"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "StepForger (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "preLaunchTask": "StepForger: start API",
+      "program": "lib/main.dart",
+      "deviceId": "chrome"
+    }
+  ]
+}

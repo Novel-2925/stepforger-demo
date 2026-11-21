@@ -1,0 +1,542 @@
+{
+  "home": {
+    "storyTitle": "The Community Fair Challenge",
+    "setting": "Maglambing, Tagbina",
+    "titleEn": "Preparing the Family Supplies",
+    "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+    "en": "One morning, the student’s family is preparing supplies for the upcoming community celebration. A family member has a list of items to buy, quantities to organize, and money to manage. The list is confusing, and the family needs help checking the totals before leaving. Forge appears and says, “Every good plan begins by understanding the problem. Let’s read the list, find the important information, and solve it one step at a time.”",
+    "fil": "Isang umaga, naghahanda ang pamilya ng mag-aaral ng mga kagamitan para sa nalalapit na pagdiriwang ng komunidad. May listahan ang isang kapamilya ng mga bibilhin, dami ng mga aayusin, at perang gagastusin. Nakalilito ang listahan, kaya kailangan ng pamilya ng tulong sa pagsuri ng mga kabuuan bago umalis. Lumitaw si Forge at nagsabi, “Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang.”",
+    "scenario": "One morning, the student’s family is preparing supplies for the upcoming community celebration. A family member has a list of items to buy, quantities to organize, and money to manage. The list is confusing, and the family needs help checking the totals before leaving. Forge appears and says, “Every good plan begins by understanding the problem. Let’s read the list, find the important information, and solve it one step at a time.”",
+    "opening": "We need three bags of rice. Each bag costs ₱48. Can you help me find the total cost?",
+    "forge": "What do we know?",
+    "modes": {
+      "easy": "Let’s start with simple totals. Look for the numbers in the story and decide whether you need to add, subtract, multiply, or divide.",
+      "normal": "Some tasks need more than one step. Work out what must be found first, then use that result to solve the next part.",
+      "hard": "The family is counting on you to check the whole plan. Pay attention to money, quantities, and whether your answer makes sense."
+    },
+    "completion": "The family checks the supply list and thanks the student for helping them prepare. The student receives a note pointing to the school, where more help is needed for the celebration.",
+    "transition": "The family checks the supply list and thanks the student for helping them prepare. The student receives a note pointing to the school, where more help is needed for the celebration.",
+    "nextStation": "school",
+    "dialogue": [
+      {
+        "speaker": "Nanay Rosa",
+        "text": "We need three bags of rice. Each bag costs ₱48. Can you help me find the total cost?"
+      },
+      {
+        "speaker": "Forge",
+        "text": "What do we know?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "There are 3 bags, and each costs ₱48."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Are the bags the same price? What operation can help us find the cost of equal groups?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "Multiplication."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Correct! Calculate 3 times ₱48. What is the total?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "₱144."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Let’s check: ₱48 plus ₱48 plus ₱48 equals ₱144. Great work!"
+      }
+    ],
+    "objective": "Help the family organize supplies and a small budget before delivering goods for the community celebration.",
+    "tagalog": {
+      "storyTitle": "Ang Hamon sa Pagdiriwang ng Komunidad",
+      "setting": "Maglambing, Tagbina",
+      "titleEn": "Paghahanda ng mga Kagamitan ng Pamilya",
+      "titleFil": "Paghahanda ng mga Kagamitan ng Pamilya",
+      "en": "Isang umaga, naghahanda ang pamilya ng mag-aaral ng mga kagamitan para sa nalalapit na pagdiriwang ng komunidad. May listahan ang isang kapamilya ng mga bibilhin, dami ng mga aayusin, at perang gagastusin. Nakalilito ang listahan, kaya kailangan ng pamilya ng tulong sa pagsuri ng mga kabuuan bago umalis. Lumitaw si Forge at nagsabi, “Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang.”",
+      "fil": "Isang umaga, naghahanda ang pamilya ng mag-aaral ng mga kagamitan para sa nalalapit na pagdiriwang ng komunidad. May listahan ang isang kapamilya ng mga bibilhin, dami ng mga aayusin, at perang gagastusin. Nakalilito ang listahan, kaya kailangan ng pamilya ng tulong sa pagsuri ng mga kabuuan bago umalis. Lumitaw si Forge at nagsabi, “Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang.”",
+      "scenario": "Isang umaga, naghahanda ang pamilya ng mag-aaral ng mga kagamitan para sa nalalapit na pagdiriwang ng komunidad. May listahan ang isang kapamilya ng mga bibilhin, dami ng mga aayusin, at perang gagastusin. Nakalilito ang listahan, kaya kailangan ng pamilya ng tulong sa pagsuri ng mga kabuuan bago umalis. Lumitaw si Forge at nagsabi, “Nagsisimula ang mabuting plano sa pag-unawa sa problema. Basahin natin ang listahan, hanapin ang mahalagang impormasyon, at lutasin ito nang paisa-isang hakbang.”",
+      "opening": "Kailangan natin ng tatlong supot ng bigas. Nagkakahalaga ng ₱48 ang bawat supot. Matutulungan mo ba akong hanapin ang kabuuang halaga?",
+      "forge": "Ano ang alam natin?",
+      "modes": {
+        "easy": "Magsimula tayo sa mga simpleng kabuuan. Hanapin ang mga bilang sa problema at alamin kung kailangang magdagdag, magbawas, magparami, o maghati.",
+        "normal": "May mga gawaing nangangailangan ng higit sa isang hakbang. Alamin kung ano ang unang dapat hanapin, saka gamitin ang sagot upang lutasin ang susunod na bahagi.",
+        "hard": "Umaasa ang pamilya sa iyo upang suriin ang buong plano. Bigyang-pansin ang pera, dami, at kung makatuwiran ang iyong sagot."
+      },
+      "completion": "Sinuri ng pamilya ang listahan ng mga kagamitan at pinasalamatan ang mag-aaral sa pagtulong sa paghahanda. Nakatanggap ang mag-aaral ng isang sulat na nagtuturo sa paaralan, kung saan kailangan pa ng tulong para sa pagdiriwang.",
+      "transition": "Sinuri ng pamilya ang listahan ng mga kagamitan at pinasalamatan ang mag-aaral sa pagtulong sa paghahanda. Nakatanggap ang mag-aaral ng isang sulat na nagtuturo sa paaralan, kung saan kailangan pa ng tulong para sa pagdiriwang.",
+      "nextStation": "school",
+      "dialogue": [
+        {
+          "speaker": "Nanay Rosa",
+          "text": "Kailangan natin ng tatlong supot ng bigas. Nagkakahalaga ng ₱48 ang bawat supot. Matutulungan mo ba akong hanapin ang kabuuang halaga?"
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ano ang alam natin?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "May 3 supot, at ₱48 ang halaga ng bawat isa."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Magkakapareho ba ang presyo ng mga supot? Anong operasyon ang makatutulong upang hanapin ang halaga ng magkakapantay na pangkat?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Pagpaparami."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama! Kwentahin ang 3 na pinarami sa ₱48. Magkano ang kabuuan?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "₱144."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Suriin natin: ₱48 at ₱48 at ₱48 ay katumbas ng ₱144. Mahusay!"
+        }
+      ],
+      "objective": "Tulungan ang pamilya na ayusin ang mga kagamitan at maliit na badyet bago maghatid ng mga gamit para sa pagdiriwang ng komunidad."
+    }
+  },
+  "school": {
+    "storyTitle": "The Community Fair Challenge",
+    "setting": "Maglambing, Tagbina",
+    "titleEn": "Organizing the Class Contribution",
+    "titleFil": "Pag-aayos ng Ambag ng Klase",
+    "en": "At school, the teacher and classmates are collecting supplies for the community celebration. Some students bring notebooks, others bring food items, and the class is also collecting money. The teacher needs an accurate count and a clear summary before the supplies are delivered. The teacher says, “Can you help us organize the donations? We need to know how many items we have and how much money the class has collected.”",
+    "fil": "Sa paaralan, nangangalap ang guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May mga mag-aaral na nagdadala ng mga kuwaderno, may nagdadala ng pagkain, at nangangalap din ng pera ang klase. Kailangan ng guro ng tamang bilang at malinaw na buod bago ihatid ang mga kagamitan. Sinabi ng guro, “Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman kung ilang gamit ang mayroon tayo at magkano ang nalikom na pera ng klase.”",
+    "scenario": "At school, the teacher and classmates are collecting supplies for the community celebration. Some students bring notebooks, others bring food items, and the class is also collecting money. The teacher needs an accurate count and a clear summary before the supplies are delivered. The teacher says, “Can you help us organize the donations? We need to know how many items we have and how much money the class has collected.”",
+    "opening": "Our class collected ₱1,250 on Monday and ₱1,875 on Tuesday. We spent ₱960 on supplies. How much money do we have left?",
+    "forge": "Do we need to find the total collected first, or subtract the expense right away? Why?",
+    "modes": {
+      "easy": "Count the donations carefully. Use the information in each question to find a total or a difference.",
+      "normal": "Now combine information from the donation list. You may need to calculate one amount before you can find the final total.",
+      "hard": "The class needs an accurate report. Check each step and make sure your result fits the quantities and money collected."
+    },
+    "completion": "The teacher confirms that the class report is correct. The class sends the supplies to the barangay hall, where volunteers are preparing the event.",
+    "transition": "The teacher confirms that the class report is correct. The class sends the supplies to the barangay hall, where volunteers are preparing the event.",
+    "nextStation": "barangay",
+    "dialogue": [
+      {
+        "speaker": "Ma'am Santos",
+        "text": "Our class collected ₱1,250 on Monday and ₱1,875 on Tuesday. We spent ₱960 on supplies. How much money do we have left?"
+      },
+      {
+        "speaker": "Forge",
+        "text": "Do we need to find the total collected first, or subtract the expense right away? Why?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "Find the total collected first."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Good thinking. Add ₱1,250 and ₱1,875. What do you get?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "₱3,125."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Now subtract the ₱960 spent on supplies. How much remains?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "₱2,165."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Correct! We added the collections, then subtracted the expense. The class has ₱2,165 left."
+      }
+    ],
+    "objective": "Help classmates and the teacher organize donated materials and calculate the class contribution.",
+    "tagalog": {
+      "storyTitle": "Ang Hamon sa Pagdiriwang ng Komunidad",
+      "setting": "Maglambing, Tagbina",
+      "titleEn": "Pag-aayos ng Ambag ng Klase",
+      "titleFil": "Pag-aayos ng Ambag ng Klase",
+      "en": "Sa paaralan, nangangalap ang guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May mga mag-aaral na nagdadala ng mga kuwaderno, may nagdadala ng pagkain, at nangangalap din ng pera ang klase. Kailangan ng guro ng tamang bilang at malinaw na buod bago ihatid ang mga kagamitan. Sinabi ng guro, “Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman kung ilang gamit ang mayroon tayo at magkano ang nalikom na pera ng klase.”",
+      "fil": "Sa paaralan, nangangalap ang guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May mga mag-aaral na nagdadala ng mga kuwaderno, may nagdadala ng pagkain, at nangangalap din ng pera ang klase. Kailangan ng guro ng tamang bilang at malinaw na buod bago ihatid ang mga kagamitan. Sinabi ng guro, “Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman kung ilang gamit ang mayroon tayo at magkano ang nalikom na pera ng klase.”",
+      "scenario": "Sa paaralan, nangangalap ang guro at mga kaklase ng mga kagamitan para sa pagdiriwang ng komunidad. May mga mag-aaral na nagdadala ng mga kuwaderno, may nagdadala ng pagkain, at nangangalap din ng pera ang klase. Kailangan ng guro ng tamang bilang at malinaw na buod bago ihatid ang mga kagamitan. Sinabi ng guro, “Matutulungan mo ba kaming ayusin ang mga donasyon? Kailangan nating malaman kung ilang gamit ang mayroon tayo at magkano ang nalikom na pera ng klase.”",
+      "opening": "Nakalikom ang ating klase ng ₱1,250 noong Lunes at ₱1,875 noong Martes. Gumastos tayo ng ₱960 sa mga kagamitan. Magkano ang natira nating pera?",
+      "forge": "Kailangan ba muna nating hanapin ang kabuuang nalikom, o ibawas agad ang gastos? Bakit?",
+      "modes": {
+        "easy": "Bilangin nang mabuti ang mga donasyon. Gamitin ang impormasyon sa bawat tanong upang hanapin ang kabuuan o diperensiya.",
+        "normal": "Pagsamahin ngayon ang impormasyon mula sa listahan ng mga donasyon. Maaaring kailanganin mong kwentahin muna ang isang halaga bago hanapin ang huling kabuuan.",
+        "hard": "Kailangan ng klase ng tamang ulat. Suriin ang bawat hakbang at tiyaking tugma ang iyong sagot sa dami ng mga kagamitan at perang nalikom."
+      },
+      "completion": "Tiniyak ng guro na tama ang ulat ng klase. Ipinadala ng klase ang mga kagamitan sa bulwagan ng barangay, kung saan naghahanda ang mga boluntaryo para sa pagdiriwang.",
+      "transition": "Tiniyak ng guro na tama ang ulat ng klase. Ipinadala ng klase ang mga kagamitan sa bulwagan ng barangay, kung saan naghahanda ang mga boluntaryo para sa pagdiriwang.",
+      "nextStation": "barangay",
+      "dialogue": [
+        {
+          "speaker": "Ma'am Santos",
+          "text": "Nakalikom ang ating klase ng ₱1,250 noong Lunes at ₱1,875 noong Martes. Gumastos tayo ng ₱960 sa mga kagamitan. Magkano ang natira nating pera?"
+        },
+        {
+          "speaker": "Forge",
+          "text": "Kailangan ba muna nating hanapin ang kabuuang nalikom, o ibawas agad ang gastos? Bakit?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Hanapin muna ang kabuuang nalikom."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Magaling ang iyong pag-iisip. Pagsamahin ang ₱1,250 at ₱1,875. Magkano ang makukuha mo?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "₱3,125."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ibawas ngayon ang ₱960 na ginastos sa mga kagamitan. Magkano ang natira?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "₱2,165."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama! Pinagsama natin ang mga nalikom, saka ibinawas ang gastos. May natirang ₱2,165 ang klase."
+        }
+      ],
+      "objective": "Tulungan ang mga kaklase at guro na ayusin ang mga naibigay na kagamitan at kwentahin ang ambag ng klase."
+    }
+  },
+  "barangay": {
+    "storyTitle": "The Community Fair Challenge",
+    "setting": "Maglambing, Tagbina",
+    "titleEn": "Planning the Community Event",
+    "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+    "en": "At the barangay hall, volunteers are preparing tables, food packs, decorations, and activity materials. The coordinator has several lists from the home and school, but the quantities and expenses must be combined before the team can make a final plan. The coordinator says, “We need a careful planner. Please check the totals and help us use our supplies wisely.”",
+    "fil": "Sa bulwagan ng barangay, naghahanda ang mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain. May ilang listahan ang tagapangasiwa mula sa bahay at paaralan, ngunit kailangang pagsamahin ang mga dami at gastos bago makagawa ng huling plano ang pangkat. Sinabi ng tagapangasiwa, “Kailangan namin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang ating mga kagamitan.”",
+    "scenario": "At the barangay hall, volunteers are preparing tables, food packs, decorations, and activity materials. The coordinator has several lists from the home and school, but the quantities and expenses must be combined before the team can make a final plan. The coordinator says, “We need a careful planner. Please check the totals and help us use our supplies wisely.”",
+    "opening": "We have ₱5,000 for decorations. Banners cost ₱1,475, and other decorations cost ₱1,860. How much of our budget will remain?",
+    "forge": "What should we find before we can calculate what remains?",
+    "modes": {
+      "easy": "Start by finding the total number of items or the total cost. Read the units and prices carefully.",
+      "normal": "The plan includes several expenses. Calculate the subtotals first, then combine or subtract them to find the amount needed.",
+      "hard": "The final plan must fit the budget and distribute supplies fairly. Use more than one operation when the situation requires it."
+    },
+    "completion": "The coordinator approves the plan and sends the student with a group of volunteers to the church, where the celebration area needs to be prepared.",
+    "transition": "The coordinator approves the plan and sends the student with a group of volunteers to the church, where the celebration area needs to be prepared.",
+    "nextStation": "church",
+    "dialogue": [
+      {
+        "speaker": "Kapitan Ramon",
+        "text": "We have ₱5,000 for decorations. Banners cost ₱1,475, and other decorations cost ₱1,860. How much of our budget will remain?"
+      },
+      {
+        "speaker": "Forge",
+        "text": "What should we find before we can calculate what remains?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "The total cost of the decorations."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Exactly. Add ₱1,475 and ₱1,860. What is the total?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "₱3,335."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Now subtract ₱3,335 from ₱5,000. What is left?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "₱1,665."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Well done! The decorations cost ₱3,335, so ₱1,665 remains in the budget."
+      }
+    ],
+    "objective": "Help community volunteers plan expenses, distribute supplies, and prepare a simple event budget.",
+    "tagalog": {
+      "storyTitle": "Ang Hamon sa Pagdiriwang ng Komunidad",
+      "setting": "Maglambing, Tagbina",
+      "titleEn": "Pagpaplano ng Pagdiriwang ng Komunidad",
+      "titleFil": "Pagpaplano ng Pagdiriwang ng Komunidad",
+      "en": "Sa bulwagan ng barangay, naghahanda ang mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain. May ilang listahan ang tagapangasiwa mula sa bahay at paaralan, ngunit kailangang pagsamahin ang mga dami at gastos bago makagawa ng huling plano ang pangkat. Sinabi ng tagapangasiwa, “Kailangan namin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang ating mga kagamitan.”",
+      "fil": "Sa bulwagan ng barangay, naghahanda ang mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain. May ilang listahan ang tagapangasiwa mula sa bahay at paaralan, ngunit kailangang pagsamahin ang mga dami at gastos bago makagawa ng huling plano ang pangkat. Sinabi ng tagapangasiwa, “Kailangan namin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang ating mga kagamitan.”",
+      "scenario": "Sa bulwagan ng barangay, naghahanda ang mga boluntaryo ng mga mesa, pakete ng pagkain, dekorasyon, at kagamitan para sa mga gawain. May ilang listahan ang tagapangasiwa mula sa bahay at paaralan, ngunit kailangang pagsamahin ang mga dami at gastos bago makagawa ng huling plano ang pangkat. Sinabi ng tagapangasiwa, “Kailangan namin ng maingat na tagaplano. Pakisuri ang mga kabuuan at tulungan kaming gamitin nang wasto ang ating mga kagamitan.”",
+      "opening": "Mayroon tayong ₱5,000 para sa mga dekorasyon. Nagkakahalaga ng ₱1,475 ang mga banderola at ₱1,860 ang iba pang dekorasyon. Magkano ang matitira sa ating badyet?",
+      "forge": "Ano ang dapat muna nating hanapin bago kwentahin ang matitira?",
+      "modes": {
+        "easy": "Magsimula sa paghahanap ng kabuuang bilang ng mga gamit o kabuuang halaga. Basahing mabuti ang mga yunit at presyo.",
+        "normal": "May ilang gastusin sa plano. Kwentahin muna ang halaga ng bawat bahagi, saka pagsamahin o ibawas ang mga ito upang hanapin ang halagang kailangan.",
+        "hard": "Dapat magkasya sa badyet ang huling plano at maipamahagi nang pantay ang mga kagamitan. Gumamit ng higit sa isang operasyon kung kailangan sa sitwasyon."
+      },
+      "completion": "Inaprubahan ng tagapangasiwa ang plano at pinasama ang mag-aaral sa isang pangkat ng mga boluntaryo papunta sa simbahan, kung saan kailangang ihanda ang lugar ng pagdiriwang.",
+      "transition": "Inaprubahan ng tagapangasiwa ang plano at pinasama ang mag-aaral sa isang pangkat ng mga boluntaryo papunta sa simbahan, kung saan kailangang ihanda ang lugar ng pagdiriwang.",
+      "nextStation": "church",
+      "dialogue": [
+        {
+          "speaker": "Kapitan Ramon",
+          "text": "Mayroon tayong ₱5,000 para sa mga dekorasyon. Nagkakahalaga ng ₱1,475 ang mga banderola at ₱1,860 ang iba pang dekorasyon. Magkano ang matitira sa ating badyet?"
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ano ang dapat muna nating hanapin bago kwentahin ang matitira?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Ang kabuuang halaga ng mga dekorasyon."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama. Pagsamahin ang ₱1,475 at ₱1,860. Magkano ang kabuuan?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "₱3,335."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ibawas ngayon ang ₱3,335 mula sa ₱5,000. Magkano ang natira?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "₱1,665."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Mahusay! Nagkakahalaga ng ₱3,335 ang mga dekorasyon, kaya may natirang ₱1,665 sa badyet."
+        }
+      ],
+      "objective": "Tulungan ang mga boluntaryo sa komunidad na planuhin ang mga gastos, ipamahagi ang mga kagamitan, at gumawa ng simpleng badyet para sa pagdiriwang."
+    }
+  },
+  "church": {
+    "storyTitle": "The Community Fair Challenge",
+    "setting": "Maglambing, Tagbina",
+    "titleEn": "Arranging the Celebration Area",
+    "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+    "en": "Near the church grounds, volunteers are arranging the community gathering area. They need to set up chairs, place supplies at different tables, and check that every group receives what it needs. One volunteer has started counting but is unsure whether the supplies will be enough. The volunteer asks, “Can you help us finish the arrangement and check our calculations before everyone arrives?”",
+    "fil": "Malapit sa bakuran ng simbahan, inaayos ng mga boluntaryo ang lugar ng pagtitipon ng komunidad. Kailangan nilang mag-ayos ng mga upuan, maglagay ng mga kagamitan sa iba't ibang mesa, at tiyaking matatanggap ng bawat pangkat ang kailangan nito. Nagsimula nang magbilang ang isang boluntaryo ngunit hindi siya tiyak kung sapat ang mga kagamitan. Nagtanong ang boluntaryo, “Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang aming mga kwenta bago dumating ang lahat?”",
+    "scenario": "Near the church grounds, volunteers are arranging the community gathering area. They need to set up chairs, place supplies at different tables, and check that every group receives what it needs. One volunteer has started counting but is unsure whether the supplies will be enough. The volunteer asks, “Can you help us finish the arrangement and check our calculations before everyone arrives?”",
+    "opening": "We need 9 rows of chairs, with 18 chairs in every row. How can we find the total number of chairs?",
+    "forge": "Are we adding the same number again and again, or sharing chairs equally?",
+    "modes": {
+      "easy": "Use the given number of chairs or supplies to calculate the total needed for each row or group.",
+      "normal": "Plan the arrangement in steps: find the total first, then compare it with the number available.",
+      "hard": "There are several groups and limited supplies. Calculate carefully to find whether there is enough and what remains after distribution."
+    },
+    "completion": "The volunteers finish setting up the gathering area. Forge points toward Libuacan, the final destination, where the student will help check the last delivery and complete the community mission.",
+    "transition": "The volunteers finish setting up the gathering area. Forge points toward Libuacan, the final destination, where the student will help check the last delivery and complete the community mission.",
+    "nextStation": "libuacan",
+    "dialogue": [
+      {
+        "speaker": "Father Miguel",
+        "text": "We need 9 rows of chairs, with 18 chairs in every row. How can we find the total number of chairs?"
+      },
+      {
+        "speaker": "Forge",
+        "text": "Are we adding the same number again and again, or sharing chairs equally?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "Adding the same number again and again."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Right. Multiplication is a quicker way to add equal groups. What is 9 times 18?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "162."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Correct! There are 162 chairs. How could you check?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "Add 18 chairs nine times, or use a multiplication check."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Exactly. The chairs are ready for the gathering!"
+      }
+    ],
+    "objective": "Help volunteers arrange chairs and supplies and calculate quantities for the gathering.",
+    "tagalog": {
+      "storyTitle": "Ang Hamon sa Pagdiriwang ng Komunidad",
+      "setting": "Maglambing, Tagbina",
+      "titleEn": "Paghahanda ng Lugar ng Pagdiriwang",
+      "titleFil": "Paghahanda ng Lugar ng Pagdiriwang",
+      "en": "Malapit sa bakuran ng simbahan, inaayos ng mga boluntaryo ang lugar ng pagtitipon ng komunidad. Kailangan nilang mag-ayos ng mga upuan, maglagay ng mga kagamitan sa iba't ibang mesa, at tiyaking matatanggap ng bawat pangkat ang kailangan nito. Nagsimula nang magbilang ang isang boluntaryo ngunit hindi siya tiyak kung sapat ang mga kagamitan. Nagtanong ang boluntaryo, “Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang aming mga kwenta bago dumating ang lahat?”",
+      "fil": "Malapit sa bakuran ng simbahan, inaayos ng mga boluntaryo ang lugar ng pagtitipon ng komunidad. Kailangan nilang mag-ayos ng mga upuan, maglagay ng mga kagamitan sa iba't ibang mesa, at tiyaking matatanggap ng bawat pangkat ang kailangan nito. Nagsimula nang magbilang ang isang boluntaryo ngunit hindi siya tiyak kung sapat ang mga kagamitan. Nagtanong ang boluntaryo, “Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang aming mga kwenta bago dumating ang lahat?”",
+      "scenario": "Malapit sa bakuran ng simbahan, inaayos ng mga boluntaryo ang lugar ng pagtitipon ng komunidad. Kailangan nilang mag-ayos ng mga upuan, maglagay ng mga kagamitan sa iba't ibang mesa, at tiyaking matatanggap ng bawat pangkat ang kailangan nito. Nagsimula nang magbilang ang isang boluntaryo ngunit hindi siya tiyak kung sapat ang mga kagamitan. Nagtanong ang boluntaryo, “Matutulungan mo ba kaming tapusin ang pag-aayos at suriin ang aming mga kwenta bago dumating ang lahat?”",
+      "opening": "Kailangan natin ng 9 na hanay ng mga upuan na may 18 upuan sa bawat hanay. Paano natin mahahanap ang kabuuang bilang ng mga upuan?",
+      "forge": "Paulit-ulit ba nating idinaragdag ang parehong bilang, o naghahati tayo ng mga upuan nang pantay?",
+      "modes": {
+        "easy": "Gamitin ang ibinigay na bilang ng mga upuan o kagamitan upang kwentahin ang kabuuang kailangan sa bawat hanay o pangkat.",
+        "normal": "Planuhin ang pag-aayos nang paisa-isang hakbang: hanapin muna ang kabuuan, saka ihambing ito sa bilang na mayroon.",
+        "hard": "May ilang pangkat at limitado ang mga kagamitan. Kwentahing mabuti kung sapat ang mga ito at kung ano ang matitira pagkatapos ipamahagi."
+      },
+      "completion": "Natapos ng mga boluntaryo ang paghahanda ng lugar ng pagtitipon. Itinuro ni Forge ang Libuacan, ang huling pupuntahan, kung saan tutulong ang mag-aaral na suriin ang huling paghahatid at tapusin ang misyon para sa komunidad.",
+      "transition": "Natapos ng mga boluntaryo ang paghahanda ng lugar ng pagtitipon. Itinuro ni Forge ang Libuacan, ang huling pupuntahan, kung saan tutulong ang mag-aaral na suriin ang huling paghahatid at tapusin ang misyon para sa komunidad.",
+      "nextStation": "libuacan",
+      "dialogue": [
+        {
+          "speaker": "Father Miguel",
+          "text": "Kailangan natin ng 9 na hanay ng mga upuan na may 18 upuan sa bawat hanay. Paano natin mahahanap ang kabuuang bilang ng mga upuan?"
+        },
+        {
+          "speaker": "Forge",
+          "text": "Paulit-ulit ba nating idinaragdag ang parehong bilang, o naghahati tayo ng mga upuan nang pantay?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Paulit-ulit na pagdaragdag ng parehong bilang."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama. Mas mabilis na paraan ng pagdaragdag ng magkakapantay na pangkat ang pagpaparami. Ano ang 9 na pinarami sa 18?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "162."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama! May 162 upuan. Paano mo masusuri ang sagot?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Idagdag ang 18 upuan nang siyam na beses, o suriin gamit ang pagpaparami."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Tama. Handa na ang mga upuan para sa pagtitipon!"
+        }
+      ],
+      "objective": "Tulungan ang mga boluntaryo na ayusin ang mga upuan at kagamitan at kwentahin ang mga dami para sa pagtitipon."
+    }
+  },
+  "libuacan": {
+    "storyTitle": "The Community Fair Challenge",
+    "setting": "Maglambing, Tagbina",
+    "titleEn": "Completing the Final Delivery",
+    "titleFil": "Pagkumpleto ng Huling Paghahatid",
+    "en": "The student reaches Libuacan with the final delivery. Volunteers are ready to begin the community celebration, but they need one last check of the delivered supplies and remaining funds. The coordinator says, “You have helped at every stop. Let’s carefully check the final numbers so we know everything is ready.” Forge reminds the student, “Take your time. Work through each part, then check whether your final answer makes sense.”",
+    "fil": "Dumating ang mag-aaral sa Libuacan dala ang huling ihahatid. Handa nang simulan ng mga boluntaryo ang pagdiriwang ng komunidad, ngunit kailangan pa nilang suriin sa huling pagkakataon ang mga naihatid na kagamitan at natitirang pondo. Sinabi ng tagapangasiwa, “Tumulong ka sa bawat pinuntahan mo. Suriin nating mabuti ang mga huling bilang upang matiyak na handa na ang lahat.” Ipinaalala ni Forge sa mag-aaral, “Huwag magmadali. Gawin ang bawat bahagi, saka suriin kung makatuwiran ang iyong huling sagot.”",
+    "scenario": "The student reaches Libuacan with the final delivery. Volunteers are ready to begin the community celebration, but they need one last check of the delivered supplies and remaining funds. The coordinator says, “You have helped at every stop. Let’s carefully check the final numbers so we know everything is ready.” Forge reminds the student, “Take your time. Work through each part, then check whether your final answer makes sense.”",
+    "opening": "We prepared 950 food packs. We delivered 375 in the morning and 286 in the afternoon. How many packs remain?",
+    "forge": "What should we find first?",
+    "modes": {
+      "easy": "Check the delivery quantities and calculate the totals needed to confirm that the supplies arrived.",
+      "normal": "Use information from more than one part of the delivery record. Find the subtotal first, then work out the remaining amount.",
+      "hard": "This is the final challenge. Combine several steps, track the quantities and money, and verify your result before submitting it."
+    },
+    "completion": "The coordinator confirms the delivery is complete. The community celebration can begin, and the student is thanked for using mathematics to help the community. Forge celebrates the student’s progress: “You solved each challenge one step at a time. You are a true StepForger!”",
+    "transition": "The coordinator confirms the delivery is complete. The community celebration can begin, and the student is thanked for using mathematics to help the community. Forge celebrates the student’s progress: “You solved each challenge one step at a time. You are a true StepForger!”",
+    "nextStation": null,
+    "dialogue": [
+      {
+        "speaker": "Mang Isko",
+        "text": "We prepared 950 food packs. We delivered 375 in the morning and 286 in the afternoon. How many packs remain?"
+      },
+      {
+        "speaker": "Forge",
+        "text": "What should we find first?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "The total number of packs delivered."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Add 375 and 286. What is the total delivered?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "661 packs."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Now subtract 661 from 950. How many packs remain?"
+      },
+      {
+        "speaker": "Learner",
+        "text": "289 packs."
+      },
+      {
+        "speaker": "Forge",
+        "text": "Great! Let’s check: 661 delivered plus 289 remaining equals 950. The delivery count is correct!"
+      }
+    ],
+    "objective": "Combine information from the journey, verify the final supplies and expenses, and complete the community celebration preparations.",
+    "tagalog": {
+      "storyTitle": "Ang Hamon sa Pagdiriwang ng Komunidad",
+      "setting": "Maglambing, Tagbina",
+      "titleEn": "Pagkumpleto ng Huling Paghahatid",
+      "titleFil": "Pagkumpleto ng Huling Paghahatid",
+      "en": "Dumating ang mag-aaral sa Libuacan dala ang huling ihahatid. Handa nang simulan ng mga boluntaryo ang pagdiriwang ng komunidad, ngunit kailangan pa nilang suriin sa huling pagkakataon ang mga naihatid na kagamitan at natitirang pondo. Sinabi ng tagapangasiwa, “Tumulong ka sa bawat pinuntahan mo. Suriin nating mabuti ang mga huling bilang upang matiyak na handa na ang lahat.” Ipinaalala ni Forge sa mag-aaral, “Huwag magmadali. Gawin ang bawat bahagi, saka suriin kung makatuwiran ang iyong huling sagot.”",
+      "fil": "Dumating ang mag-aaral sa Libuacan dala ang huling ihahatid. Handa nang simulan ng mga boluntaryo ang pagdiriwang ng komunidad, ngunit kailangan pa nilang suriin sa huling pagkakataon ang mga naihatid na kagamitan at natitirang pondo. Sinabi ng tagapangasiwa, “Tumulong ka sa bawat pinuntahan mo. Suriin nating mabuti ang mga huling bilang upang matiyak na handa na ang lahat.” Ipinaalala ni Forge sa mag-aaral, “Huwag magmadali. Gawin ang bawat bahagi, saka suriin kung makatuwiran ang iyong huling sagot.”",
+      "scenario": "Dumating ang mag-aaral sa Libuacan dala ang huling ihahatid. Handa nang simulan ng mga boluntaryo ang pagdiriwang ng komunidad, ngunit kailangan pa nilang suriin sa huling pagkakataon ang mga naihatid na kagamitan at natitirang pondo. Sinabi ng tagapangasiwa, “Tumulong ka sa bawat pinuntahan mo. Suriin nating mabuti ang mga huling bilang upang matiyak na handa na ang lahat.” Ipinaalala ni Forge sa mag-aaral, “Huwag magmadali. Gawin ang bawat bahagi, saka suriin kung makatuwiran ang iyong huling sagot.”",
+      "opening": "Naghanda kami ng 950 pakete ng pagkain. Naghatid kami ng 375 noong umaga at 286 noong hapon. Ilang pakete ang natira?",
+      "forge": "Ano ang dapat muna nating hanapin?",
+      "modes": {
+        "easy": "Suriin ang dami ng mga naihatid at kwentahin ang mga kabuuan upang matiyak na dumating ang mga kagamitan.",
+        "normal": "Gamitin ang impormasyon mula sa higit sa isang bahagi ng talaan ng paghahatid. Hanapin muna ang kabuuan ng isang bahagi, saka kwentahin ang natitirang dami o halaga.",
+        "hard": "Ito ang huling hamon. Pagsamahin ang ilang hakbang, subaybayan ang mga dami at pera, at suriin ang iyong sagot bago ito isumite."
+      },
+      "completion": "Tiniyak ng tagapangasiwa na kumpleto ang paghahatid. Maaari nang magsimula ang pagdiriwang ng komunidad, at pinasalamatan ang mag-aaral sa paggamit ng matematika upang makatulong sa komunidad. Ipinagdiwang ni Forge ang pag-unlad ng mag-aaral: “Nalutas mo ang bawat hamon nang paisa-isang hakbang. Isa kang tunay na StepForger!”",
+      "transition": "Tiniyak ng tagapangasiwa na kumpleto ang paghahatid. Maaari nang magsimula ang pagdiriwang ng komunidad, at pinasalamatan ang mag-aaral sa paggamit ng matematika upang makatulong sa komunidad. Ipinagdiwang ni Forge ang pag-unlad ng mag-aaral: “Nalutas mo ang bawat hamon nang paisa-isang hakbang. Isa kang tunay na StepForger!”",
+      "nextStation": null,
+      "dialogue": [
+        {
+          "speaker": "Mang Isko",
+          "text": "Naghanda kami ng 950 pakete ng pagkain. Naghatid kami ng 375 noong umaga at 286 noong hapon. Ilang pakete ang natira?"
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ano ang dapat muna nating hanapin?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "Ang kabuuang bilang ng mga naihatid na pakete."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Pagsamahin ang 375 at 286. Ilan ang kabuuang naihatid?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "661 pakete."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Ibawas ngayon ang 661 mula sa 950. Ilang pakete ang natira?"
+        },
+        {
+          "speaker": "Mag-aaral",
+          "text": "289 pakete."
+        },
+        {
+          "speaker": "Forge",
+          "text": "Mahusay! Suriin natin: 661 na naihatid at 289 na natira ay katumbas ng 950. Tama ang bilang ng mga naihatid!"
+        }
+      ],
+      "objective": "Pagsamahin ang impormasyon mula sa paglalakbay, suriin ang huling mga kagamitan at gastos, at tapusin ang paghahanda para sa pagdiriwang ng komunidad."
+    }
+  }
+}

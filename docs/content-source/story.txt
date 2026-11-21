@@ -1,0 +1,249 @@
+STEPFORGER
+Story Scenarios and Station Narratives
+“In every step, forge knowledge.”
+Purpose: This document provides a connected story for the five stations in StepForger. Each station contains a real-life scenario, mode-unlock dialogue, a completion moment, and sample questions to guide the later development of the full question bank.
+Overall Story: The Community Fair Challenge
+A community celebration is approaching in Maglambing, Tagbina. The student becomes a young problem-solver helping family members, teachers, community workers, and local volunteers prepare for the event. Every station has a practical challenge that can only be completed by using mathematics carefully. Completing a station moves the story forward and reveals the next destination on the map.
+The student’s companion is Forge, a friendly guide who encourages them to read each situation carefully, identify what is known and what must be found, plan the steps, calculate, and check the answer. Station characters introduce the problems and respond to the student’s progress.
+How to Solve a StepForger Question — Grade 4 Guide
+Forge: “Hi, builder! I’m Forge. I’ll help you solve each math problem. We’ll take it one step at a time. Ready?”
+PLAYER CHOOSES: [Let’s go!]  [Please read it to me]
+Forge, if “Let’s go!”: “Great! Tap the speaker button any time you want to hear the words again.”
+Forge, if “Please read it to me”: “Sure! Tap the speaker button to hear me read. Let’s try our first problem.”
+FORGE SHOWS THE PROBLEM: “A family has ₱500. They spend ₱185 on food and ₱76 on other things. How much money is left?”
+Forge: “Let’s read the story. Do you want to hear it again, or are you ready?”
+PLAYER CHOOSES: [Read it again]  [I’m ready!]
+Forge: “Step 1: Read or listen to the whole problem. Picture what is happening. The family starts with ₱500 and buys two things.”
+Forge: “Step 2: What do we need to find?”
+PLAYER CHOOSES: [The money they had at first]  [The money they have left]  [The cost of the food]
+IF PLAYER CHOOSES “The money they have left”: Forge: “That’s right! We need to find how much money is left after shopping. Nice work!”
+IF PLAYER CHOOSES ANOTHER ANSWER: Forge: “Good try! Look at the last question: ‘How much money is left?’ That tells us what to find. Try again.”
+Forge: “Step 3: Which numbers do we need to solve the problem?”
+PLAYER CHOOSES: [₱500, ₱185, and ₱76]  [Only ₱500]  [Only ₱185 and ₱76]
+IF PLAYER CHOOSES ALL THREE AMOUNTS: Forge: “Yes! ₱500 is the money they start with. ₱185 and ₱76 are the costs.”
+IF PLAYER CHOOSES ANOTHER ANSWER: Forge: “Almost! We need the starting money and both costs to find what is left. Try again.”
+Forge: “Step 4: What should we do first? We need to find how much the family spent in all.”
+PLAYER CHOOSES: [Add ₱185 and ₱76]  [Take ₱76 away from ₱185]  [Multiply ₱185 by ₱76]
+IF PLAYER CHOOSES ADDITION: Forge: “Correct! Add the two costs to find the total spent.”
+IF PLAYER CHOOSES ANOTHER ANSWER: Forge: “Think about it. We have two costs and want one total. Which math step joins amounts?”
+Forge: “Let’s add: ₱185 + ₱76 = ₱261. The family spent ₱261. What should we do next to find the money left?”
+PLAYER CHOOSES: [Subtract ₱261 from ₱500]  [Add ₱261 to ₱500]  [Multiply ₱500 by ₱261]
+IF PLAYER CHOOSES SUBTRACTION: Forge: “That’s it! Take the amount spent away from the money they started with.”
+IF PLAYER CHOOSES ANOTHER ANSWER: Forge: “The family had ₱500 and spent ₱261. To find what is left, subtract ₱261 from ₱500.”
+Forge: “Step 5 and 6: Now solve: ₱500 − ₱261 = ₱239. The family has ₱239 left.”
+Forge: “Step 7: Let’s check. Does ₱239 left make sense if the family started with ₱500 and spent ₱261?”
+PLAYER CHOOSES: [Yes. ₱261 spent and ₱239 left make ₱500.]  [No. The money left should be more than ₱500.]
+IF PLAYER CHOOSES YES: Forge: “Well done! ₱261 + ₱239 = ₱500. The spent money and the money left make the starting amount.”
+IF PLAYER CHOOSES NO: Forge: “Let’s check together. The family spent some money, so it should have less than ₱500 left. Also, ₱261 + ₱239 = ₱500.”
+Forge: “Step 8: You’re ready to answer! How much money is left?”
+PLAYER TYPES OR CHOOSES: [₱239]  [₱261]  [₱324]
+IF PLAYER ANSWERS ₱239: Forge: “Great job! The answer is ₱239. You read the story, found the numbers, chose what to do, solved it, and checked your answer. You did it!”
+IF PLAYER CHOOSES AN INCORRECT ANSWER: Forge: “Not yet, but that’s okay! First add ₱185 and ₱76. Then take that total away from ₱500. You can look at the steps and try again.”
+INTERACTIVE REMINDER: Forge: “Don’t pick a math step just because you see a word. Think about what is happening and what you need to find. Tap [Hint] or [Listen again] if you need help.”
+OPTIONAL IN-GAME BUTTONS: [Hint] gives a clue; [Listen again] reads the problem or instruction; [Show me the steps] goes through the example again; [Continue] starts the next question.
+GAME DESIGN NOTE: Show one question at a time. Let the learner answer before Forge speaks again. Be kind and helpful. Let the learner try again, then wait for them to tap Continue.
+Station 1 — Home: Preparing the Family Supplies
+Setting: Family home in Maglambing
+Station objective: Help the family organize supplies and a small budget before delivering goods for the community celebration.
+Scenario introduction
+One morning, the student’s family is preparing supplies for the upcoming community celebration. A family member has a list of items to buy, quantities to organize, and money to manage. The list is confusing, and the family needs help checking the totals before leaving. Forge appears and says, “Every good plan begins by understanding the problem. Let’s read the list, find the important information, and solve it one step at a time.”
+Mode progression dialogue
+Easy: “Let’s start with simple totals. Look for the numbers in the story and decide whether you need to add, subtract, multiply, or divide.”
+Medium: “Some tasks need more than one step. Work out what must be found first, then use that result to solve the next part.”
+Hard: “The family is counting on you to check the whole plan. Pay attention to money, quantities, and whether your answer makes sense.”
+Sample questions
+Easy — What is the total cost of 3 bags of rice at ₱48 each?
+Medium — A family has ₱500. They spend ₱185 on groceries and ₱76 on other supplies. How much money remains?
+Hard — The family buys 8 packs of cups with 25 cups in each pack. They use 137 cups for preparation. How many cups are left?
+Station completion
+The family checks the supply list and thanks the student for helping them prepare. The student receives a note pointing to the school, where more help is needed for the celebration.
+Station 2 — School: Organizing the Class Contribution
+Setting: Local elementary school
+Station objective: Help classmates and the teacher organize donated materials and calculate the class contribution.
+Scenario introduction
+At school, the teacher and classmates are collecting supplies for the community celebration. Some students bring notebooks, others bring food items, and the class is also collecting money. The teacher needs an accurate count and a clear summary before the supplies are delivered. The teacher says, “Can you help us organize the donations? We need to know how many items we have and how much money the class has collected.”
+Mode progression dialogue
+Easy: “Count the donations carefully. Use the information in each question to find a total or a difference.”
+Medium: “Now combine information from the donation list. You may need to calculate one amount before you can find the final total.”
+Hard: “The class needs an accurate report. Check each step and make sure your result fits the quantities and money collected.”
+Sample questions
+Easy — Four students each donate 12 notebooks. How many notebooks do they donate altogether?
+Medium — The class collected ₱1,250 on Monday and ₱1,875 on Tuesday. It spends ₱960 on supplies. How much money remains?
+Hard — Three classes donate 145, 178, and 167 food packs. Volunteers place them equally into 10 delivery boxes. How many food packs go in each box, and are any left over?
+Station completion
+The teacher confirms that the class report is correct. The class sends the supplies to the barangay hall, where volunteers are preparing the event.
+Station 3 — Barangay Hall: Planning the Community Event
+Setting: Barangay hall and community preparation area
+Station objective: Help community volunteers plan expenses, distribute supplies, and prepare a simple event budget.
+Scenario introduction
+At the barangay hall, volunteers are preparing tables, food packs, decorations, and activity materials. The coordinator has several lists from the home and school, but the quantities and expenses must be combined before the team can make a final plan. The coordinator says, “We need a careful planner. Please check the totals and help us use our supplies wisely.”
+Mode progression dialogue
+Easy: “Start by finding the total number of items or the total cost. Read the units and prices carefully.”
+Medium: “The plan includes several expenses. Calculate the subtotals first, then combine or subtract them to find the amount needed.”
+Hard: “The final plan must fit the budget and distribute supplies fairly. Use more than one operation when the situation requires it.”
+Sample questions
+Easy — A volunteer buys 6 rolls of ribbon at ₱35 per roll. What is the total cost?
+Medium — The barangay has ₱5,000 for decorations. It spends ₱1,475 on banners and ₱1,860 on other decorations. How much of the budget remains?
+Hard — Volunteers have 864 bottled-water packs and arrange them equally for 12 groups. Each group uses 4 packs during preparation. How many packs does each group have left after preparation?
+Station completion
+The coordinator approves the plan and sends the student with a group of volunteers to the church, where the celebration area needs to be prepared.
+Station 4 — Church: Arranging the Celebration Area
+Setting: Church grounds or community gathering area
+Station objective: Help volunteers arrange chairs and supplies and calculate quantities for the gathering.
+Scenario introduction
+Near the church grounds, volunteers are arranging the community gathering area. They need to set up chairs, place supplies at different tables, and check that every group receives what it needs. One volunteer has started counting but is unsure whether the supplies will be enough. The volunteer asks, “Can you help us finish the arrangement and check our calculations before everyone arrives?”
+Mode progression dialogue
+Easy: “Use the given number of chairs or supplies to calculate the total needed for each row or group.”
+Medium: “Plan the arrangement in steps: find the total first, then compare it with the number available.”
+Hard: “There are several groups and limited supplies. Calculate carefully to find whether there is enough and what remains after distribution.”
+Sample questions
+Easy — There are 9 rows with 18 chairs in each row. How many chairs are arranged?
+Medium — There are 240 cups for 8 tables. Each table uses 21 cups. How many cups remain after the cups are shared equally and each table takes its share?
+Hard — Volunteers arrange 576 chairs equally into 16 sections. Then 5 chairs in each section are reserved for guests who arrive later. How many chairs are available for other guests in each section?
+Station completion
+The volunteers finish setting up the gathering area. Forge points toward Libuacan, the final destination, where the student will help check the last delivery and complete the community mission.
+Station 5 — Libuacan: Completing the Final Delivery
+Setting: Libuacan and the final community delivery point
+Station objective: Combine information from the journey, verify the final supplies and expenses, and complete the community celebration preparations.
+Scenario introduction
+The student reaches Libuacan with the final delivery. Volunteers are ready to begin the community celebration, but they need one last check of the delivered supplies and remaining funds. The coordinator says, “You have helped at every stop. Let’s carefully check the final numbers so we know everything is ready.” Forge reminds the student, “Take your time. Work through each part, then check whether your final answer makes sense.”
+Mode progression dialogue
+Easy: “Check the delivery quantities and calculate the totals needed to confirm that the supplies arrived.”
+Medium: “Use information from more than one part of the delivery record. Find the subtotal first, then work out the remaining amount.”
+Hard: “This is the final challenge. Combine several steps, track the quantities and money, and verify your result before submitting it.”
+Sample questions
+Easy — The team delivers 7 boxes containing 24 food packs each. How many food packs are delivered?
+Medium — The team prepares 950 food packs. It delivers 375 in the morning and 286 in the afternoon. How many packs remain?
+Hard — The event budget is ₱10,000. The team spends ₱2,450 on food, ₱1,875 on supplies, and ₱1,260 on transport. How much money remains, and if the remaining money is shared equally among 5 activity teams, how much does each team receive?
+Station completion
+The coordinator confirms the delivery is complete. The community celebration can begin, and the student is thanked for using mathematics to help the community. Forge celebrates the student’s progress: “You solved each challenge one step at a time. You are a true StepForger!”
+Teacher / Developer Reference: Sample Solution Walkthroughs
+These walkthroughs model the thinking students should use. They can be presented as optional hints or short explanations after a student has attempted a question.
+Station 1 — Home
+Question: What is the total cost of 3 bags of rice at ₱48 each?
+Identify the equal groups: 3 bags, each costing ₱48.
+Multiply: 3 × ₱48 = ₱144.
+Check: Three bags should cost more than one bag, so ₱144 is reasonable.
+Answer: ₱144.
+Station 2 — School
+Question: The class collected ₱1,250 on Monday and ₱1,875 on Tuesday. It spends ₱960 on supplies. How much money remains?
+Add the two collections: ₱1,250 + ₱1,875 = ₱3,125.
+Subtract the expense: ₱3,125 − ₱960 = ₱2,165.
+Check: The remaining amount is less than the total collected.
+Answer: ₱2,165.
+Station 3 — Barangay Hall
+Question: The barangay has ₱5,000. It spends ₱1,475 on banners and ₱1,860 on other decorations. How much remains?
+Add the expenses: ₱1,475 + ₱1,860 = ₱3,335.
+Subtract from the budget: ₱5,000 − ₱3,335 = ₱1,665.
+Check: The expenses are below the budget, leaving ₱1,665.
+Answer: ₱1,665.
+Station 4 — Church
+Question: There are 9 rows with 18 chairs in each row. How many chairs are arranged?
+There are 9 equal rows with 18 chairs per row.
+Multiply: 9 × 18 = 162.
+Check: 9 groups of 18 gives a total of 162 chairs.
+Answer: 162 chairs.
+Station 5 — Libuacan
+Question: The team prepares 950 food packs. It delivers 375 in the morning and 286 in the afternoon. How many packs remain?
+Add the deliveries: 375 + 286 = 661.
+Subtract the delivered packs from the total: 950 − 661 = 289.
+Check: The remaining amount plus the delivered amount equals the original total: 289 + 661 = 950.
+Answer: 289 food packs.
+Implementation Notes
+The sample questions above are illustrative examples. A complete question bank should be created for each mode and station, with the number of questions clearly defined.
+Apply the 60% mastery rule to the number of questions in the mode. For example, 3 out of 5 correct answers meets the requirement.
+After a student submits an answer, mark that question as answered and do not show it again, regardless of whether the response was correct or incorrect.
+When a mode is unlocked, show its short learning discussion before the student begins the new set of questions.
+Provide a speaker button for scenario text, dialogue, instructions, learning discussions, and questions. Students should be able to replay audio.
+Question wording and number sizes should be reviewed against the intended Grade 4 curriculum and adjusted to the students’ current learning progress.
+
+A. First-Time Tutorial Dialogue
+Forge: Welcome to StepForger! I’ll help you solve problems one step at a time.
+Forge: First, read the whole story. You can also press the speaker button if you want me to read it aloud.
+Forge: Next, ask yourself: What do I need to find?
+Learner prompt: Choose or say what the question is asking.
+Forge: Great! Now, which numbers and details will help us solve it? Not every number is always needed.
+Learner prompt: Tap or select the useful information.
+Forge: Now think about the operation. Are we joining amounts, finding what remains, making equal groups, or sharing equally?
+Learner prompt: Choose addition, subtraction, multiplication, or division.
+Forge: Some problems need more than one step. Let’s decide what to calculate first, then what to calculate next.
+Learner prompt: Choose the first step or arrange the steps in order.
+Forge: Now solve carefully. After you get an answer, check if it makes sense in the story.
+Forge: You’re ready! Remember: understand the story, plan the steps, solve, and check.
+B. Worked Example as a Conversation
+Problem shown on screen: A family has ₱500. They spend ₱185 on groceries and ₱76 on other supplies. How much money remains?
+Forge: Let’s solve this together. What are we trying to find?
+Learner prompt: The money the family has left.
+Forge: That’s right. What money did the family start with?
+Learner prompt: ₱500.
+Forge: Good. They bought groceries for ₱185 and other supplies for ₱76. What should we work out first?
+Learner prompt: Add the two expenses.
+Forge: Exactly! ₱185 plus ₱76 equals ₱261. That is the total amount spent. What should we do next to find the money left?
+Learner prompt: Subtract ₱261 from ₱500.
+Forge: Yes! ₱500 minus ₱261 equals ₱239. How can we check if our answer makes sense?
+Learner prompt: The family spent ₱261 and has ₱239 left. Together, that is ₱500.
+Forge: Excellent! The family has ₱239 remaining. We added the expenses first, then subtracted them from the starting money.
+C. Station Dialogues
+Station 1 — Home: Preparing the Family Supplies
+Family member: We need three bags of rice. Each bag costs ₱48. Can you help me find the total cost?
+Forge: What do we know?
+Learner prompt: There are 3 bags, and each costs ₱48.
+Forge: Are the bags the same price? What operation can help us find the cost of equal groups?
+Learner prompt: Multiplication.
+Forge: Correct! Calculate 3 times ₱48. What is the total?
+Learner prompt: ₱144.
+Forge: Let’s check: ₱48 plus ₱48 plus ₱48 equals ₱144. Great work!
+Station 2 — School: Organizing the Class Contribution
+Teacher: Our class collected ₱1,250 on Monday and ₱1,875 on Tuesday. We spent ₱960 on supplies. How much money do we have left?
+Forge: Do we need to find the total collected first, or subtract the expense right away? Why?
+Learner prompt: Find the total collected first.
+Forge: Good thinking. Add ₱1,250 and ₱1,875. What do you get?
+Learner prompt: ₱3,125.
+Forge: Now subtract the ₱960 spent on supplies. How much remains?
+Learner prompt: ₱2,165.
+Forge: Correct! We added the collections, then subtracted the expense. The class has ₱2,165 left.
+Station 3 — Barangay Hall: Planning the Community Event
+Coordinator: We have ₱5,000 for decorations. Banners cost ₱1,475, and other decorations cost ₱1,860. How much of our budget will remain?
+Forge: What should we find before we can calculate what remains?
+Learner prompt: The total cost of the decorations.
+Forge: Exactly. Add ₱1,475 and ₱1,860. What is the total?
+Learner prompt: ₱3,335.
+Forge: Now subtract ₱3,335 from ₱5,000. What is left?
+Learner prompt: ₱1,665.
+Forge: Well done! The decorations cost ₱3,335, so ₱1,665 remains in the budget.
+Station 4 — Church: Arranging the Celebration Area
+Volunteer: We need 9 rows of chairs, with 18 chairs in every row. How can we find the total number of chairs?
+Forge: Are we adding the same number again and again, or sharing chairs equally?
+Learner prompt: Adding the same number again and again.
+Forge: Right. Multiplication is a quicker way to add equal groups. What is 9 times 18?
+Learner prompt: 162.
+Forge: Correct! There are 162 chairs. How could you check?
+Learner prompt: Add 18 chairs nine times, or use a multiplication check.
+Forge: Exactly. The chairs are ready for the gathering!
+Station 5 — Libuacan: Completing the Final Delivery
+Coordinator: We prepared 950 food packs. We delivered 375 in the morning and 286 in the afternoon. How many packs remain?
+Forge: What should we find first?
+Learner prompt: The total number of packs delivered.
+Forge: Add 375 and 286. What is the total delivered?
+Learner prompt: 661 packs.
+Forge: Now subtract 661 from 950. How many packs remain?
+Learner prompt: 289 packs.
+Forge: Great! Let’s check: 661 delivered plus 289 remaining equals 950. The delivery count is correct!
+D. Dialogue Prompts That Build HOTS
+These short prompts encourage students to explain, analyze, check, and evaluate rather than only calculate. Use them when appropriate for the current question and difficulty mode.
+Understanding: Forge: “What are we trying to find in this story?”
+Choosing a strategy: Forge: “Which operation fits what is happening? Tell me why.”
+Planning: Forge: “What should we calculate first? How will that help with the next step?”
+Analyzing: Forge: “Which information is important, and which information can we ignore?”
+Evaluating: Forge: “A character got a different answer. How could we check whose answer makes sense?”
+Finding an error: Forge: “Look at this solution. Where do you think the mistake happened?”
+Transfer / what-if: Forge: “What would change if we had two more tables? Which part of your plan would you change?”
+Reflection: Forge: “How did you check your answer? Can you think of another way?”
+E. How the Dialogue Appears in the Game
+Story scene. The station character speaks first, introducing the situation in a short speech bubble. The text-to-speech speaker button reads it aloud.
+Forge asks one question at a time. Forge appears beside the question card and asks a short guiding question. Avoid showing all prompts at once.
+Student responds. Students tap an answer, select an operation, arrange steps, or enter a number. For HOTS questions, use simple choices or short explanations appropriate for Grade 4.
+Hint if needed. If the student requests help or struggles, Forge asks a smaller guiding question instead of immediately giving the answer.
+Feedback. After submission, Forge gives brief encouraging feedback and explains the key reasoning. The answered question is recorded and does not reappear.
+Mode transition. When a mode is unlocked, Forge introduces the next learning discussion through a short dialogue before the next set of questions begins.
+Audio support. Every dialogue, question, instruction, and hint has a speaker control so learners can listen again at their own pace.

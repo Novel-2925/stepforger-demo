@@ -1,0 +1,272 @@
+[
+  {
+    "id": "hair-auto",
+    "name": "Starter hairstyle",
+    "nameFil": "Panimulang buhok",
+    "slot": "hair",
+    "price": 0,
+    "color": "#432b26",
+    "design": "auto"
+  },
+  {
+    "id": "shoes-white",
+    "name": "Cloud sneakers",
+    "nameFil": "Puting sapatos",
+    "slot": "shoes",
+    "price": 0,
+    "color": "#f8fafc",
+    "design": "sneakers"
+  },
+  {
+    "id": "hair-chestnut-crop",
+    "name": "Chestnut side sweep",
+    "nameFil": "Tabing buhok na kastanyas",
+    "slot": "hair",
+    "price": 80,
+    "color": "#724631",
+    "design": "short"
+  },
+  {
+    "id": "hair-chestnut-waves",
+    "name": "Chestnut long waves",
+    "nameFil": "Mahabang buhok na kastanyas",
+    "slot": "hair",
+    "price": 100,
+    "color": "#724631",
+    "design": "long"
+  },
+  {
+    "id": "hair-chestnut-bun",
+    "name": "Chestnut space buns",
+    "nameFil": "Dalawang pusod na kastanyas",
+    "slot": "hair",
+    "price": 120,
+    "color": "#724631",
+    "design": "buns"
+  },
+  {
+    "id": "hair-midnight-crop",
+    "name": "Midnight side sweep",
+    "nameFil": "Tabing buhok na hatinggabi",
+    "slot": "hair",
+    "price": 80,
+    "color": "#282a40",
+    "design": "short"
+  },
+  {
+    "id": "hair-midnight-waves",
+    "name": "Midnight long waves",
+    "nameFil": "Mahabang buhok na hatinggabi",
+    "slot": "hair",
+    "price": 100,
+    "color": "#282a40",
+    "design": "long"
+  },
+  {
+    "id": "hair-midnight-bun",
+    "name": "Midnight space buns",
+    "nameFil": "Dalawang pusod na hatinggabi",
+    "slot": "hair",
+    "price": 120,
+    "color": "#282a40",
+    "design": "buns"
+  },
+  {
+    "id": "hair-honey-crop",
+    "name": "Honey side sweep",
+    "nameFil": "Tabing buhok na pulot",
+    "slot": "hair",
+    "price": 80,
+    "color": "#c68c42",
+    "design": "short"
+  },
+  {
+    "id": "hair-honey-waves",
+    "name": "Honey long waves",
+    "nameFil": "Mahabang buhok na pulot",
+    "slot": "hair",
+    "price": 100,
+    "color": "#c68c42",
+    "design": "long"
+  },
+  {
+    "id": "hair-honey-bun",
+    "name": "Honey space buns",
+    "nameFil": "Dalawang pusod na pulot",
+    "slot": "hair",
+    "price": 120,
+    "color": "#c68c42",
+    "design": "buns"
+  },
+  {
+    "id": "hat-coral-cap",
+    "name": "Coral star cap",
+    "nameFil": "Sombrerong koral",
+    "slot": "hat",
+    "price": 90,
+    "color": "#ed6e80",
+    "design": "cap"
+  },
+  {
+    "id": "shirt-coral-varsity",
+    "name": "Coral varsity jacket",
+    "nameFil": "Dyaket na koral",
+    "slot": "shirt",
+    "price": 110,
+    "color": "#ed6e80",
+    "design": "varsity"
+  },
+  {
+    "id": "shirt-coral-stripe",
+    "name": "Coral stripe tee",
+    "nameFil": "Guhitang kamisetang koral",
+    "slot": "shirt",
+    "price": 90,
+    "color": "#ed6e80",
+    "design": "stripe"
+  },
+  {
+    "id": "pants-coral-cargo",
+    "name": "Coral cargo pants",
+    "nameFil": "Cargo na koral",
+    "slot": "pants",
+    "price": 100,
+    "color": "#ed6e80",
+    "design": "cargo"
+  },
+  {
+    "id": "shoes-coral-sneakers",
+    "name": "Coral sneakers",
+    "nameFil": "Sapatos na koral",
+    "slot": "shoes",
+    "price": 60,
+    "color": "#ed6e80",
+    "design": "sneakers"
+  },
+  {
+    "id": "shoes-coral-boots",
+    "name": "Coral adventure boots",
+    "nameFil": "Botang koral",
+    "slot": "shoes",
+    "price": 100,
+    "color": "#ed6e80",
+    "design": "boots"
+  },
+  {
+    "id": "hat-ocean-cap",
+    "name": "Ocean star cap",
+    "nameFil": "Sombrerong dagat",
+    "slot": "hat",
+    "price": 90,
+    "color": "#368bc1",
+    "design": "cap"
+  },
+  {
+    "id": "shirt-ocean-varsity",
+    "name": "Ocean varsity jacket",
+    "nameFil": "Dyaket na dagat",
+    "slot": "shirt",
+    "price": 110,
+    "color": "#368bc1",
+    "design": "varsity"
+  },
+  {
+    "id": "shirt-ocean-stripe",
+    "name": "Ocean stripe tee",
+    "nameFil": "Guhitang kamisetang dagat",
+    "slot": "shirt",
+    "price": 90,
+    "color": "#368bc1",
+    "design": "stripe"
+  },
+  {
+    "id": "pants-ocean-cargo",
+    "name": "Ocean cargo pants",
+    "nameFil": "Cargo na dagat",
+    "slot": "pants",
+    "price": 100,
+    "color": "#368bc1",
+    "design": "cargo"
+  },
+  {
+    "id": "shoes-ocean-sneakers",
+    "name": "Ocean sneakers",
+    "nameFil": "Sapatos na dagat",
+    "slot": "shoes",
+    "price": 60,
+    "color": "#368bc1",
+    "design": "sneakers"
+  },
+  {
+    "id": "shoes-ocean-boots",
+    "name": "Ocean adventure boots",
+    "nameFil": "Botang dagat",
+    "slot": "shoes",
+    "price": 100,
+    "color": "#368bc1",
+    "design": "boots"
+  },
+  {
+    "id": "hat-mint-cap",
+    "name": "Mint star cap",
+    "nameFil": "Sombrerong menta",
+    "slot": "hat",
+    "price": 90,
+    "color": "#38b994",
+    "design": "cap"
+  },
+  {
+    "id": "shirt-mint-varsity",
+    "name": "Mint varsity jacket",
+    "nameFil": "Dyaket na menta",
+    "slot": "shirt",
+    "price": 110,
+    "color": "#38b994",
+    "design": "varsity"
+  },
+  {
+    "id": "shirt-mint-stripe",
+    "name": "Mint stripe tee",
+    "nameFil": "Guhitang kamisetang menta",
+    "slot": "shirt",
+    "price": 90,
+    "color": "#38b994",
+    "design": "stripe"
+  },
+  {
+    "id": "pants-mint-cargo",
+    "name": "Mint cargo pants",
+    "nameFil": "Cargo na menta",
+    "slot": "pants",
+    "price": 100,
+    "color": "#38b994",
+    "design": "cargo"
+  },
+  {
+    "id": "shoes-mint-sneakers",
+    "name": "Mint sneakers",
+    "nameFil": "Sapatos na menta",
+    "slot": "shoes",
+    "price": 60,
+    "color": "#38b994",
+    "design": "sneakers"
+  },
+  {
+    "id": "shoes-mint-boots",
+    "name": "Mint adventure boots",
+    "nameFil": "Botang menta",
+    "slot": "shoes",
+    "price": 100,
+    "color": "#38b994",
+    "design": "boots"
+  },
+  {
+    "id": "face-glasses",
+    "name": "Curious glasses",
+    "nameFil": "Salamin ng mausisa",
+    "slot": "face",
+    "price": 75,
+    "color": "#486db1",
+    "design": "glasses"
+  }
+]

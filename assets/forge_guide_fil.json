@@ -1,0 +1,26 @@
+{
+  "title": "Paano Lutasin ang Isang Tanong sa StepForger — Gabay para sa Baitang 4",
+  "introduction": "Kumusta! Ako si Forge. Tutulungan kitang lutasin ang bawat problema sa matematika. Gagawin natin ito nang paisa-isang hakbang. Handa ka na ba?",
+  "problem": "May ₱500 ang isang pamilya. Gumastos sila ng ₱185 sa pagkain at ₱76 sa iba pang bagay. Magkano ang natirang pera?",
+  "reminder": "Huwag pumili ng operasyon dahil lamang sa isang salitang nakita mo. Isipin kung ano ang nangyayari at kung ano ang kailangang hanapin. Pindutin ang [Pahiwatig] o [Pakinggan muli] kung kailangan mo ng tulong.",
+  "steps": [
+    {"text":"Hakbang 1: Basahin o pakinggan ang buong problema. Isipin kung ano ang nangyayari. Nagsimula ang pamilya sa ₱500 at bumili ng dalawang bagay.","options":[],"answer":-1},
+    {"text":"Hakbang 2: Ano ang kailangan nating hanapin?","options":["Ang perang mayroon sila sa simula","Ang natira nilang pera","Ang halaga ng pagkain"],"answer":1,"feedback":"Tama! Kailangan nating hanapin kung magkano ang natirang pera pagkatapos mamili. Mahusay!","retry":"Magandang pagsubok! Tingnan ang huling tanong: ‘Magkano ang natirang pera?’ Iyan ang kailangan nating hanapin. Subukan muli."},
+    {"text":"Hakbang 3: Aling mga bilang ang kailangan natin upang lutasin ang problema?","options":["₱500, ₱185, at ₱76","₱500 lamang","₱185 at ₱76 lamang"],"answer":0,"feedback":"Tama! ₱500 ang pera nila sa simula. Ang ₱185 at ₱76 naman ang mga gastos.","retry":"Malapit na! Kailangan natin ang pera sa simula at ang dalawang gastos upang hanapin ang natira. Subukan muli."},
+    {"text":"Hakbang 4: Ano ang una nating gagawin? Kailangan nating hanapin ang kabuuang ginastos ng pamilya.","options":["Pagsamahin ang ₱185 at ₱76","Ibawas ang ₱76 mula sa ₱185","Iparami ang ₱185 sa ₱76"],"answer":0,"feedback":"Tama! Pagsamahin ang dalawang gastos upang hanapin ang kabuuang ginastos.","retry":"Pag-isipan mo. May dalawang gastos tayo at gusto nating hanapin ang kabuuan. Anong operasyon ang nagsasama ng mga halaga?"},
+    {"text":"Magdagdag tayo: ₱185 + ₱76 = ₱261. Gumastos ang pamilya ng ₱261. Ano ang susunod nating gagawin upang hanapin ang natirang pera?","options":["Ibawas ang ₱261 mula sa ₱500","Idagdag ang ₱261 sa ₱500","Iparami ang ₱500 sa ₱261"],"answer":0,"feedback":"Tama! Ibawas ang ginastos mula sa perang mayroon sila sa simula.","retry":"May ₱500 ang pamilya at gumastos sila ng ₱261. Upang hanapin ang natira, ibawas ang ₱261 mula sa ₱500."},
+    {"text":"Hakbang 5 at 6: Lutasin ngayon: ₱500 − ₱261 = ₱239. May natirang ₱239 ang pamilya.","options":[],"answer":-1},
+    {"text":"Hakbang 7: Suriin natin. Makatuwiran bang ₱239 ang natira kung nagsimula ang pamilya sa ₱500 at gumastos ng ₱261?","options":["Oo. Ang ₱261 na ginastos at ₱239 na natira ay katumbas ng ₱500.","Hindi. Dapat mas malaki sa ₱500 ang natirang pera."],"answer":0,"feedback":"Mahusay! ₱261 + ₱239 = ₱500. Ang ginastos at natirang pera ay katumbas ng pera sa simula.","retry":"Suriin natin nang magkasama. Gumastos ang pamilya, kaya dapat mas mababa sa ₱500 ang natira. Gayundin, ₱261 + ₱239 = ₱500."},
+    {"text":"Hakbang 8: Handa ka nang sumagot! Magkano ang natirang pera?","options":["₱239","₱261","₱324"],"answer":0,"feedback":"Mahusay! Ang sagot ay ₱239. Binasa mo ang problema, hinanap ang mga bilang, pinili ang gagawin, nilutas ito, at sinuri ang sagot. Nagawa mo ito!","retry":"Hindi pa tama, pero ayos lang! Pagsamahin muna ang ₱185 at ₱76. Pagkatapos, ibawas ang kabuuan mula sa ₱500. Maaari mong tingnan ang mga hakbang at subukan muli."}
+  ],
+  "hints":[
+    "Ano ang kailangan nating hanapin sa problemang ito?",
+    "Anong operasyon ang angkop sa nangyayari? Ipaliwanag kung bakit.",
+    "Ano ang dapat muna nating kwentahin? Paano ito makatutulong sa susunod na hakbang?",
+    "Aling impormasyon ang mahalaga, at alin ang hindi kailangan?",
+    "May ibang sagot ang isang tauhan. Paano natin masusuri kung aling sagot ang makatuwiran?",
+    "Tingnan ang solusyong ito. Saan kaya nagkamali?",
+    "Ano ang magbabago kung may dalawa pang mesa? Aling bahagi ng plano ang babaguhin mo?",
+    "Paano mo sinuri ang iyong sagot? May naiisip ka bang ibang paraan?"
+  ]
+}

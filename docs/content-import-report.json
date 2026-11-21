@@ -1,0 +1,40 @@
+{
+  "sourceDocuments": [
+    "StepForger_Story_Scenarios_Grade4_Readability (4).docx",
+    "StepForger_1500_Grade4_Multiple_Choice_Test (3).docx"
+  ],
+  "sourceHashes": {
+    "story": "66f9ff5440d13f4bfee2b4207d3fac4e1289e7cc5be2c5041ab86b8138e030b4",
+    "questions": "84e77a5860f1fe2a0a636ae30649626cc28018ab56ee59c3c9acf1a5c89bbabb"
+  },
+  "found": 1500,
+  "imported": 1500,
+  "counts": {
+    "home": {
+      "easy": 100,
+      "normal": 100,
+      "hard": 100
+    },
+    "school": {
+      "easy": 100,
+      "normal": 100,
+      "hard": 100
+    },
+    "barangay": {
+      "easy": 100,
+      "normal": 100,
+      "hard": 100
+    },
+    "church": {
+      "easy": 100,
+      "normal": 100,
+      "hard": 100
+    },
+    "libuacan": {
+      "easy": 100,
+      "normal": 100,
+      "hard": 100
+    }
+  },
+  "issues": []
+}

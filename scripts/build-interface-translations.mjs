@@ -1,0 +1,48 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source = fs.readFileSync('src/data/translations.ts','utf8');
+const object = (marker, end) => { const start=source.indexOf('{',source.indexOf(marker));return vm.runInNewContext('('+source.slice(start,source.indexOf(end,start)+1)+')'); };
+const en=object('const en =','} as const'), fil=object('const fil:', '};');
+const strings = Object.fromEntries(Object.entries(en).map(([key,value])=>[value.toLowerCase(),fil[key]]));
+for(const [key,value] of Object.entries(JSON.parse(fs.readFileSync('assets/error_translations.json','utf8')))) strings[key.toLowerCase()]=value;
+Object.assign(strings, {
+  'help':'Tulong', 'how to play':'Paano maglaro', 'stars':'Mga bituin',
+  'explore the map, choose an unlocked station and difficulty, and listen to your guide before answering five questions.':'Galugarin ang mapa, pumili ng bukas na istasyon at antas ng hirap, at makinig sa gabay bago sagutin ang limang tanong.',
+  'preview outfits, buy items with coins, and equip your purchases to customize your character.':'Subukan ang mga kasuotan, bumili gamit ang barya, at isuot ang mga binili para baguhin ang iyong karakter.',
+  'adjust language, read aloud, music, and sound effects. your settings are saved.':'Ayusin ang wika, pagbasa nang malakas, musika, at mga tunog. Naka-save ang iyong mga setting.',
+  'spend coins in the shop on outfits and helpful supplies.':'Gamitin ang barya sa tindahan para sa mga kasuotan at kapaki-pakinabang na gamit.',
+  'each attempt costs 6 energy. energy refills by 6 each minute up to 50. energy packs are available in the shop.':'Bawat pagsubok ay nagkakahalaga ng 6 na enerhiya. Nadadagdagan ito ng 6 bawat minuto hanggang 50. May mga pakete ng enerhiya sa tindahan.',
+  'each correct answer earns one star, up to five per attempt. earn at least three stars to unlock the next difficulty at that station.':'Bawat tamang sagot ay may isang bituin, hanggang lima bawat pagsubok. Kumuha ng tatlong bituin o higit pa upang buksan ang susunod na antas ng hirap sa istasyong iyon.',
+  'step into your next adventure!':'Simulan ang susunod mong pakikipagsapalaran!',
+  'student':'Mag-aaral','teacher':'Guro','locker':'Bihisan', 'profile':'Profile',
+  'choose your character':'Piliin ang iyong karakter','are you male or female?':'Lalaki o babae ka ba?',
+  'enter your name':'Ilagay ang iyong pangalan','your name…':'Iyong pangalan…', 'checking…':'Sinusuri…','saving…':'Sine-save…',
+  'enter the game':'Pumasok sa laro','boy':'Batang lalaki','girl':'Batang babae', 'male':'Lalaki','female':'Babae',
+  'student profile':'Profile ng mag-aaral','edit profile':'I-edit ang profile','choose your avatar':'Piliin ang iyong avatar',
+  'log out?':'Mag-log out?', 'log out':'Mag-log out','your latest progress will be saved before leaving.':'Ise-save ang pinakabagong progreso bago umalis.',
+  'teacher access remains in the web dashboard.':'Nasa web dashboard ang pagpasok ng guro.',
+  'reset progress':'I-reset ang progreso', 'reset all progress?':'I-reset ang lahat ng progreso?', 'reset':'I-reset',
+  'levels, stars, coins, outfits, boosts, and scores will return to their starting values.':'Babalik sa simula ang mga hamon, bituin, barya, kasuotan, tulong, at iskor.',
+  'progress reset.':'Na-reset ang progreso.', 'sound':'Tunog','music':'Musika','language':'Wika','filipino':'Tagalog',
+  'locked':'Naka-lock','player':'Manlalaro','energy':'Enerhiya','coins':'Barya','points':'Puntos',
+  'read aloud':'Basahin nang malakas','resume':'Ituloy','pause':'I-pause','replay':'Ulitin','instructions':'Mga tagubilin',
+  'in-app read aloud':'Pagbasa nang malakas sa laro','close':'Isara', 'done':'Tapos', 'my outfit':'Aking kasuotan',
+  'not enough coins.':'Kulang ang barya.', 'world map':'Mapa ng mundo', 'home':'Bahay','school':'Paaralan','church':'Simbahan',
+  'barangay hall':'Bulwagan ng barangay','caretaker':'Tagapangalaga', 'mother':'Nanay', 'captain':'Kapitan','priest':'Pari',
+  'start':'Simulan', 'server':'Server', 'keep practicing!':'Patuloy na magsanay!',
+  'music volume':'Lakas ng musika','sound effects volume':'Lakas ng mga tunog',
+  'could not save progress. check your connection and try logging out again.':'Hindi na-save ang progreso. Suriin ang koneksyon at subukang mag-log out muli.',
+  'a block-world learning adventure':'Pakikipagsapalaran sa mundo ng mga bloke',
+  'follow the path. forge your future.':'Tahakin ang daan. Hubugin ang iyong kinabukasan.',
+  'choose boy or girl':'Pumili ng batang lalaki o babae','choose male or female.':'Pumili ng lalaki o babae.',
+  'you need 6 energy. energy refills every minute.':'Kailangan ng 6 enerhiya. Nagdadagdag ito bawat minuto.',
+  'cannot reach the stepforger server. check your connection and try again.':'Hindi makakonekta sa StepForger server. Suriin ang koneksyon at subukan muli.',
+  'enter a student name to continue.':'Ilagay ang pangalan ng mag-aaral upang magpatuloy.',
+});
+fs.writeFileSync('lib/interface_strings.dart', '// Generated by scripts/build-interface-translations.mjs\nconst interfaceStrings = <String,String>'+JSON.stringify(strings,null,2).replaceAll('$','\\$')+';\n');
+const missing=new Set();
+for(const p of ['lib/student_screens.dart','lib/guide_screens.dart']) {
+  const s=fs.readFileSync(p,'utf8');
+  for(const m of s.matchAll(/(?:Text\(\s*|label:\s*|title:\s*)'([^'\n]+)'/g)) if(!strings[m[1].toLowerCase()] && /[a-zA-Z]/.test(m[1]) && !m[1].includes('$')) missing.add(m[1]);
+}
+console.log('Remaining native phrases:',JSON.stringify([...missing]));
