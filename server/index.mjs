@@ -50,8 +50,12 @@ db.exec(`
 
 // Additive migration: preserve every existing student id and game-data document.
 const columns = new Set(db.prepare('PRAGMA table_info(students)').all().map(c => c.name));
-for (const [name, type] of [['display_name', 'TEXT'], ['access_hash', 'TEXT'], ['last_activity', 'TEXT']]) {
+for (const [name, type] of [['display_name', 'TEXT'], ['access_hash', 'TEXT'], ['last_activity', 'TEXT'], ['deleted_at', 'TEXT']]) {
   if (!columns.has(name)) db.exec(`ALTER TABLE students ADD COLUMN ${name} ${type}`);
+}
+const teacherColumns = new Set(db.prepare('PRAGMA table_info(teachers)').all().map(c => c.name));
+for (const [name, type] of [['full_name', 'TEXT'], ['email', 'TEXT']]) {
+  if (!teacherColumns.has(name)) db.exec(`ALTER TABLE teachers ADD COLUMN ${name} ${type}`);
 }
 db.exec(`UPDATE students SET display_name = username WHERE display_name IS NULL;
   CREATE TABLE IF NOT EXISTS attempt_history (
@@ -63,6 +67,12 @@ db.exec(`UPDATE students SET display_name = username WHERE display_name IS NULL;
 const AVATARS = ['blue', 'red', 'green', 'purple'];
 const SESSION_DAYS = 30;
 const sha256 = (s) => crypto.createHash('sha256').update(s).digest('hex');
+const rosterStreams = new Set();
+function publishRosterEvent(event) {
+  for (const stream of rosterStreams) {
+    if (!stream.destroyed && !stream.writableEnded) stream.write(`data: ${event}\n\n`);
+  }
+}
 
 // ---------- helpers ----------
 class HttpError extends Error {
@@ -215,6 +225,7 @@ function credential(row) {
 function requireStudent(body) {
   const row = body.studentId ? db.prepare('SELECT * FROM students WHERE id = ?').get(Number(body.studentId)) : findStudent(cleanName(body.username, 14));
   if (!row) throw new HttpError(404, 'Student profile not found.');
+  if (row.deleted_at) throw new HttpError(404, 'Student profile not found.');
   if (!row.access_hash || typeof body.studentToken !== 'string' || sha256(body.studentToken) !== row.access_hash) {
     throw new HttpError(401, 'Use this student’s saved profile on their device or restore with a profile access code.');
   }
@@ -263,13 +274,24 @@ function metrics(row) {
     active: !!row.last_activity && Date.now() - Date.parse(row.last_activity.replace(' ', 'T') + 'Z') <= 7 * 86400000 };
 }
 function teacherStudents() {
-  return db.prepare('SELECT * FROM students ORDER BY display_name COLLATE NOCASE, id').all().map(row => ({ ...studentToJson(row), metrics: metrics(row) }));
+  return db.prepare('SELECT * FROM students WHERE deleted_at IS NULL ORDER BY display_name COLLATE NOCASE, id').all()
+    .map(row => ({ ...studentToJson(row), metrics: metrics(row) }));
 }
 function dashboardSummary(students) {
   return { totalStudents: students.length, activeStudents: students.filter(s => s.metrics.active).length,
     totalStars: students.reduce((n, s) => n + s.metrics.stars, 0),
     averageProgress: students.length ? Math.round(students.reduce((n, s) => n + s.metrics.overallProgress, 0) / students.length) : 0,
     activityDefinition: 'Active means a saved gameplay attempt within the last 7 days.' };
+}
+function teacherProfile(teacher) {
+  const row = db.prepare('SELECT * FROM teachers WHERE id = ?').get(teacher.id);
+  if (!row) throw new HttpError(404, 'Teacher profile not found.');
+  return {
+    username: row.username,
+    fullName: typeof row.full_name === 'string' ? row.full_name : '',
+    email: typeof row.email === 'string' && row.email ? row.email : FIREBASE_TEACHER_EMAIL,
+    createdAt: row.created_at ?? null,
+  };
 }
 
 // ---------- routes ----------
@@ -302,7 +324,15 @@ const routes = {
     }
     return { token: newSession(row.id), username: row.username };
   },
-  'GET /api/teacher/me': ({ req }) => ({ username: requireTeacher(req).username }),
+  'GET /api/teacher/me': ({ req }) => teacherProfile(requireTeacher(req)),
+  'PUT /api/teacher/me': ({ req, body }) => {
+    const teacher = requireTeacher(req);
+    const fullName = cleanName(body.fullName, 80);
+    const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
+    if (email !== FIREBASE_TEACHER_EMAIL) throw new HttpError(400, 'The authorized teacher email cannot be changed here.');
+    db.prepare('UPDATE teachers SET full_name = ?, email = ? WHERE id = ?').run(fullName, email, teacher.id);
+    return teacherProfile(teacher);
+  },
   'POST /api/teacher/logout': ({ req }) => {
     const t = requireTeacher(req);
     db.prepare('DELETE FROM teacher_sessions WHERE token_hash = ?').run(t.tokenHash);
@@ -320,14 +350,22 @@ const routes = {
   },
   'POST /api/teacher/student-access': ({req, body}) => {
     requireTeacher(req);
-    const row = db.prepare('SELECT * FROM students WHERE id = ?').get(Number(body.studentId));
+    const row = db.prepare('SELECT * FROM students WHERE id = ? AND deleted_at IS NULL').get(Number(body.studentId));
     if (!row) throw new HttpError(404, 'Student profile not found.');
     return { accessCode: `SF-${row.id}:${credential(row)}` };
+  },
+  'DELETE /api/teacher/roster/student': ({ req, body }) => {
+    requireTeacher(req);
+    const id = Number(body.studentId);
+    if (!Number.isSafeInteger(id) || id <= 0) throw new HttpError(400, 'A valid student ID is required.');
+    const result = db.prepare("UPDATE students SET deleted_at = datetime('now') WHERE id = ? AND deleted_at IS NULL").run(id);
+    if (!result.changes) throw new HttpError(404, 'Student profile not found.');
+    return { ok: true, archived: true };
   },
   'GET /api/teacher/student': ({ req }) => {
     requireTeacher(req);
     const id = Number(new URL(req.url, 'http://x').searchParams.get('id'));
-    const row = db.prepare('SELECT * FROM students WHERE id = ?').get(id);
+    const row = db.prepare('SELECT * FROM students WHERE id = ? AND deleted_at IS NULL').get(id);
     if (!row) throw new HttpError(404, 'Student profile not found.');
     return { student: { ...studentToJson(row), metrics: metrics(row) } };
   },
@@ -356,6 +394,7 @@ const routes = {
       .run(internalName, username, body.gender, body.avatarId, JSON.stringify(sanitizeGameData(body.data)));
     const row = db.prepare('SELECT * FROM students WHERE id = ?').get(result.lastInsertRowid);
     const studentToken = credential(row);
+    publishRosterEvent('registered');
     return { exists: false, studentToken, student: studentToJson(row) };
   },
   'PUT /api/student/save': ({ body }) => {
@@ -475,6 +514,20 @@ export function createApiServer({
       req.stepforgerTeacher = await authorizeFirebaseTeacher(req, verifyFirebaseToken);
     }
     req.enforceFirebaseAuth = enforceFirebaseAuth;
+    if (req.method === 'GET' && pathname === '/api/teacher/roster/events') {
+      if (!enforceFirebaseAuth) requireTeacher(req);
+      res.writeHead(200, {
+        ...apiHeaders,
+        'Content-Type': 'text/event-stream; charset=utf-8',
+        'Connection': 'keep-alive',
+        'X-Accel-Buffering': 'no',
+      });
+      res.write('data: connected\n\n');
+      rosterStreams.add(res);
+      const heartbeat = setInterval(() => { if (!res.destroyed && !res.writableEnded) res.write(': keep-alive\n\n'); }, 25000);
+      res.on('close', () => { clearInterval(heartbeat); rosterStreams.delete(res); });
+      return;
+    }
     const handler = routes[`${req.method} ${pathname}`];
     if (!handler) throw new HttpError(404, 'Not found.');
     const body = req.method === 'GET' ? {} : await readBody(req);

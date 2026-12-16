@@ -72,13 +72,15 @@ async function check(name, operation) {
   passed++;
   console.log(`PASS ${name}`);
 }
-async function api(pathname, { token, method = 'GET', origin } = {}) {
+async function api(pathname, { token, method = 'GET', origin, body } = {}) {
   return fetch(base + pathname, {
     method,
     headers: {
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
       ...(origin ? { Origin: origin } : {}),
+      ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
     },
+    body: body === undefined ? undefined : JSON.stringify(body),
   });
 }
 
@@ -98,8 +100,68 @@ try {
   await check('valid signed token for configured teacher opens existing teacher record', async () => {
     const response = await api('/api/teacher/me', { token: makeToken() });
     assert.equal(response.status, 200);
-    assert.deepEqual(await response.json(), { username: TEACHER_EMAIL });
+    const profile = await response.json();
+    assert.equal(profile.username, TEACHER_EMAIL);
+    assert.equal(profile.email, TEACHER_EMAIL);
+    assert.equal(profile.fullName, '');
+    assert.equal(typeof profile.createdAt, 'string');
     assert.equal(withDb(db => db.prepare('SELECT id FROM teachers WHERE username = ?').get(TEACHER_EMAIL).id), existingTeacherId);
+  });
+  await check('teacher profile update is authenticated and returns normalized fields', async () => {
+    const response = await api('/api/teacher/me', { token: makeToken(), method: 'PUT', body: { fullName: 'Miming Kobi', email: TEACHER_EMAIL } });
+    assert.equal(response.status, 200);
+    const profile = await response.json();
+    assert.equal(profile.fullName, 'Miming Kobi');
+    assert.equal(profile.email, TEACHER_EMAIL);
+    const changedEmail = await api('/api/teacher/me', { token: makeToken(), method: 'PUT', body: { fullName: 'Miming Kobi', email: 'someone@example.com' } });
+    assert.equal(changedEmail.status, 400);
+  });
+  await check('empty roster returns a safe empty collection', async () => {
+    const response = await api('/api/teacher/students', { token: makeToken() });
+    assert.equal(response.status, 200);
+    assert.deepEqual((await response.json()).students, []);
+  });
+  await check('roster event stream rejects requests without Firebase authentication', async () => {
+    const response = await api('/api/teacher/roster/events');
+    assert.equal(response.status, 401);
+  });
+  await check('authenticated roster event stream reports connection and new registrations', async () => {
+    const response = await api('/api/teacher/roster/events', { token: makeToken() });
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-type') ?? '', /text\/event-stream/);
+    const reader = response.body.getReader();
+    const connected = await reader.read();
+    assert.match(new TextDecoder().decode(connected.value), /data: connected/);
+    const created = await api('/api/student/create', { method: 'POST', body: { username: 'EventStudent', gender: 'female', avatarId: 'purple' } });
+    assert.equal(created.status, 200);
+    const registered = await reader.read();
+    assert.match(new TextDecoder().decode(registered.value), /data: registered/);
+    await reader.cancel();
+  });
+  await check('student archive hides roster row but preserves the student record', async () => {
+    const students = await api('/api/teacher/students', { token: makeToken() });
+    const student = (await students.json()).students[0];
+    assert.equal(student.displayName, 'EventStudent');
+    const recovery = await api('/api/teacher/student-access', { token: makeToken(), method: 'POST', body: { studentId: student.id } });
+    assert.equal(recovery.status, 200);
+    assert.match((await recovery.json()).accessCode, new RegExp(`^SF-${student.id}:`));
+    const before = withDb(db => db.prepare('SELECT data, access_hash FROM students WHERE id = ?').get(student.id));
+    withDb(db => db.prepare('INSERT INTO attempt_history (student_id, attempt_id, station_id, mode, data) VALUES (?, ?, ?, ?, ?)')
+      .run(student.id, 'archive-history', 'home', 'easy', '{"preserved":true}'));
+    const response = await api('/api/teacher/roster/student', { token: makeToken(), method: 'DELETE', body: { studentId: student.id } });
+    assert.equal(response.status, 200);
+    assert.equal((await response.json()).archived, true);
+    const after = withDb(db => db.prepare('SELECT data, access_hash, deleted_at FROM students WHERE id = ?').get(student.id));
+    assert.ok(after.deleted_at);
+    assert.equal(after.data, before.data);
+    assert.equal(after.access_hash, before.access_hash);
+    const roster = await api('/api/teacher/students', { token: makeToken() });
+    assert.deepEqual((await roster.json()).students, []);
+    assert.equal((await api(`/api/teacher/student?id=${student.id}`, { token: makeToken() })).status, 404);
+    const count = withDb(db => db.prepare('SELECT COUNT(*) AS count FROM students WHERE id = ?').get(student.id).count);
+    assert.equal(count, 1);
+    const history = withDb(db => db.prepare('SELECT data FROM attempt_history WHERE student_id = ? AND attempt_id = ?').get(student.id, 'archive-history'));
+    assert.deepEqual(JSON.parse(history.data), { preserved: true });
   });
   await check('different Firebase UID is rejected', async () => {
     withDb(db => db.prepare('DELETE FROM teachers WHERE username = ?').run(TEACHER_EMAIL));
@@ -123,7 +185,7 @@ try {
   await check('valid Firebase user creates a missing linked teacher row with a hash only', async () => {
     const response = await api('/api/teacher/me', { token: makeToken() });
     assert.equal(response.status, 200);
-    assert.deepEqual(await response.json(), { username: TEACHER_EMAIL });
+    assert.equal((await response.json()).email, TEACHER_EMAIL);
     const row = withDb(db => db.prepare('SELECT username, salt, password_hash FROM teachers WHERE username = ?').get(TEACHER_EMAIL));
     assert.equal(row.username, TEACHER_EMAIL);
     assert.equal(row.salt.length, 32);
