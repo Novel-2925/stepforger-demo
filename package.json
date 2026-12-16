@@ -11,6 +11,7 @@
     "server": "node server/index.mjs",
     "start": "npm run build && node server/index.mjs",
     "test:api": "node server/test.mjs",
+    "test:narration": "node server/narration-test.mjs",
     "test:firebase-auth": "node server/firebase-auth-test.mjs",
     "test:firebase-http": "node server/firebase-http-test.mjs",
     "test:ui": "vitest run tests/ui.test.tsx",
