@@ -4,7 +4,7 @@ import fs from 'node:fs';
 const PORT = 3077, DB = '/tmp/sf-test.db', B = `http://localhost:${PORT}`;
 for (const f of [DB, DB + '-wal', DB + '-shm']) fs.rmSync(f, { force: true });
 let proc;
-const start = async () => { proc = spawn('node', ['server/index.mjs'], { env: { ...process.env, PORT, DB_PATH: DB }, stdio: 'ignore' }); await new Promise((r) => setTimeout(r, 1200)); };
+const start = async () => { proc = spawn('node', ['server/index.mjs'], { env: { ...process.env, NODE_ENV: 'test', PORT, DB_PATH: DB }, stdio: 'ignore' }); await new Promise((r) => setTimeout(r, 1200)); };
 const stop = async () => { proc.kill(); await new Promise((r) => setTimeout(r, 400)); };
 const identities = new Map();
 const call = async (m, p, body, token) => {
