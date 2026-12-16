@@ -6,15 +6,24 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
+import { createFirebaseIdTokenVerifier, FirebaseTokenVerifierUnavailableError, InvalidFirebaseIdTokenError } from './firebase-auth.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT ?? 3001);
 const DB_PATH = process.env.DB_PATH ?? path.join(__dirname, 'data', 'stepforger.db');
 const DIST = path.join(__dirname, '..', 'flutter-deploy');
+const FIREBASE_PROJECT_ID = process.env.FIREBASE_PROJECT_ID ?? 'stepforger-b4ae8';
+const FIREBASE_TEACHER_UID = process.env.FIREBASE_TEACHER_UID ?? 'XDqPX0EoQmdr61QBFjuUxaeqVFW2';
+const FIREBASE_TEACHER_EMAIL = (process.env.FIREBASE_TEACHER_EMAIL ?? 'mimingkobi@gmail.com').trim().toLowerCase();
+const verifyFirebaseIdToken = createFirebaseIdTokenVerifier({
+  projectId: FIREBASE_PROJECT_ID,
+  teacherUid: FIREBASE_TEACHER_UID,
+});
 
 fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
 const db = new DatabaseSync(DB_PATH);
 db.exec(`
+  PRAGMA busy_timeout = 5000;
   PRAGMA journal_mode = WAL;
   CREATE TABLE IF NOT EXISTS teachers (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -75,6 +84,7 @@ function newSession(teacherId) {
   return token;
 }
 function requireTeacher(req) {
+  if (req.stepforgerTeacher) return req.stepforgerTeacher;
   const token = (req.headers.authorization ?? '').replace(/^Bearer\s+/i, '');
   if (!token) throw new HttpError(401, 'Please log in as a teacher.');
   const row = db.prepare(
@@ -87,6 +97,51 @@ function requireTeacher(req) {
     throw new HttpError(401, 'Your session expired. Please log in again.');
   }
   return { id: row.id, username: row.username, tokenHash: sha256(token) };
+}
+
+async function authorizeFirebaseTeacher(req, verifier = verifyFirebaseIdToken) {
+  const token = (req.headers.authorization ?? '').match(/^Bearer\s+(.+)$/i)?.[1];
+  if (!token) throw new HttpError(401, 'Please sign in with the authorized Firebase teacher account.');
+
+  let claims;
+  try {
+    claims = await verifier(token);
+  } catch (error) {
+    if (error instanceof FirebaseTokenVerifierUnavailableError) {
+      throw new HttpError(503, 'Unable to verify your sign-in right now. Please try again.');
+    }
+    if (error instanceof InvalidFirebaseIdTokenError) {
+      throw new HttpError(401, 'Your Firebase sign-in is invalid or expired. Please sign in again.');
+    }
+    throw error;
+  }
+  if (typeof claims.email !== 'string' || claims.email.trim().toLowerCase() !== FIREBASE_TEACHER_EMAIL) {
+    throw new HttpError(403, 'This Firebase account is not authorized to use the Teacher Dashboard.');
+  }
+
+  // Link only after the signature, configured UID, and email have all been verified.
+  // Reuse an existing SQLite identity; otherwise create one with an unrecoverable random
+  // legacy password hash so Firebase remains the only production sign-in mechanism.
+  db.exec('BEGIN IMMEDIATE');
+  let teacher;
+  try {
+    teacher = db.prepare('SELECT id, username FROM teachers WHERE username = ? COLLATE NOCASE')
+      .get(FIREBASE_TEACHER_EMAIL);
+    if (!teacher) {
+      const salt = crypto.randomBytes(16).toString('hex');
+      const oneTimeSecret = crypto.randomBytes(32).toString('hex');
+      db.prepare('INSERT INTO teachers (username, salt, password_hash) VALUES (?, ?, ?) ON CONFLICT(username) DO NOTHING')
+        .run(FIREBASE_TEACHER_EMAIL, salt, hashPassword(oneTimeSecret, salt));
+      teacher = db.prepare('SELECT id, username FROM teachers WHERE username = ? COLLATE NOCASE')
+        .get(FIREBASE_TEACHER_EMAIL);
+    }
+    db.exec('COMMIT');
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
+  if (!teacher) throw new HttpError(500, 'The authorized Firebase teacher could not be linked to StepForger.');
+  return { id: teacher.id, username: teacher.username, tokenHash: sha256(token), uid: claims.sub };
 }
 
 const num = (v, d, min = 0, max = 1e9) => (Number.isFinite(v) ? Math.min(max, Math.max(min, Math.floor(v))) : d);
@@ -220,7 +275,8 @@ function dashboardSummary(students) {
 // ---------- routes ----------
 const routes = {
   'GET /api/health': () => ({service: 'StepForger', ok: true}),
-  'POST /api/teacher/register': ({ body }) => {
+  'POST /api/teacher/register': ({ req, body }) => {
+    if (req.enforceFirebaseAuth) throw new HttpError(403, 'Teacher accounts must be authorized through Firebase.');
     const username = cleanName(body.username, 30);
     const password = typeof body.password === 'string' ? body.password : '';
     if (username.length < 3) throw new HttpError(400, 'Username must be at least 3 characters.');
@@ -235,7 +291,8 @@ const routes = {
       .run(username, salt, hashPassword(password, salt));
     return { token: newSession(Number(lastInsertRowid)), username };
   },
-  'POST /api/teacher/login': ({ body }) => {
+  'POST /api/teacher/login': ({ req, body }) => {
+    if (req.enforceFirebaseAuth) throw new HttpError(410, 'Teacher sign-in now uses Firebase Authentication.');
     const username = cleanName(body.username, 30);
     const password = typeof body.password === 'string' ? body.password : '';
     if (!username || !password || password.length > 128) throw new HttpError(401, 'Incorrect username or password.');
@@ -378,19 +435,46 @@ function serveStatic(req, res) {
   fs.createReadStream(file).pipe(res);
 }
 
-export const server = http.createServer(async (req, res) => {
+const defaultTeacherOrigins = [
+  'https://stepforger-teacher-dashboard.web.app',
+  'https://stepforger-b4ae8.web.app',
+  'https://stepforger-b4ae8.firebaseapp.com',
+  'http://localhost:5174',
+  'http://127.0.0.1:5174',
+  'http://localhost:4174',
+  'http://127.0.0.1:4174',
+];
+
+export function createApiServer({
+  enforceFirebaseAuth = process.env.NODE_ENV !== 'test',
+  verifyFirebaseToken = verifyFirebaseIdToken,
+} = {}) {
+  const teacherOrigins = new Set([
+    ...defaultTeacherOrigins,
+    ...(process.env.TEACHER_DASHBOARD_ORIGIN ?? '').split(',').map(origin => origin.trim()).filter(Boolean),
+  ]);
+  return http.createServer(async (req, res) => {
   const pathname = new URL(req.url, 'http://x').pathname;
   if (!pathname.startsWith('/api/')) return serveStatic(req, res);
+  const isTeacherRoute = pathname.startsWith('/api/teacher/');
+  const requestOrigin = req.headers.origin;
+  const teacherOriginAllowed = isTeacherRoute && requestOrigin && teacherOrigins.has(requestOrigin);
   const apiHeaders = {
     'Content-Type': 'application/json',
     'Cache-Control': 'no-store',
-    'Access-Control-Allow-Origin': '*',
     'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-    'Access-Control-Allow-Methods': 'GET, POST, PUT, OPTIONS'
+    'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
+    ...(isTeacherRoute
+      ? (teacherOriginAllowed ? { 'Access-Control-Allow-Origin': requestOrigin, Vary: 'Origin' } : {})
+      : { 'Access-Control-Allow-Origin': '*' }),
   };
   if (req.method === 'OPTIONS') { res.writeHead(204, apiHeaders); res.end(); return; }
   const send = (status, obj) => { res.writeHead(status, apiHeaders); res.end(JSON.stringify(obj)); };
   try {
+    if (enforceFirebaseAuth && isTeacherRoute && !['/api/teacher/login', '/api/teacher/register'].includes(pathname)) {
+      req.stepforgerTeacher = await authorizeFirebaseTeacher(req, verifyFirebaseToken);
+    }
+    req.enforceFirebaseAuth = enforceFirebaseAuth;
     const handler = routes[`${req.method} ${pathname}`];
     if (!handler) throw new HttpError(404, 'Not found.');
     const body = req.method === 'GET' ? {} : await readBody(req);
@@ -400,7 +484,10 @@ export const server = http.createServer(async (req, res) => {
     console.error(e);
     send(500, { error: 'Server error. Please try again.' });
   }
-});
+  });
+}
+
+export const server = createApiServer();
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   server.listen(PORT, () => console.log(`StepForger server on http://localhost:${PORT}  (db: ${DB_PATH})`));
