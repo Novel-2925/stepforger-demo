@@ -63,6 +63,7 @@ const server = createApiServer({ enforceFirebaseAuth: true, verifyFirebaseToken:
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const base = `http://127.0.0.1:${server.address().port}`;
 let passed = 0;
+let eventStudent;
 function withDb(operation) {
   const db = new DatabaseSync(process.env.DB_PATH);
   try { return operation(db); } finally { db.close(); }
@@ -134,11 +135,22 @@ try {
     assert.match(new TextDecoder().decode(connected.value), /data: connected/);
     const created = await api('/api/student/create', { method: 'POST', body: { username: 'EventStudent', gender: 'female', avatarId: 'purple' } });
     assert.equal(created.status, 200);
+    eventStudent = await created.json();
     const registered = await reader.read();
     assert.match(new TextDecoder().decode(registered.value), /data: registered/);
     await reader.cancel();
   });
   await check('student archive hides roster row but preserves the student record', async () => {
+    const classResponse = await api('/api/teacher/classrooms', {
+      token: makeToken(), method: 'POST', body: { name: 'Integration class', grade: '5', section: 'A' },
+    });
+    assert.equal(classResponse.status, 200);
+    const classroom = await classResponse.json();
+    const enrollment = await api('/api/student/enroll', {
+      method: 'POST',
+      body: { studentId: eventStudent.student.id, studentToken: eventStudent.studentToken, code: classroom.code },
+    });
+    assert.equal(enrollment.status, 200);
     const students = await api('/api/teacher/students', { token: makeToken() });
     const student = (await students.json()).students[0];
     assert.equal(student.displayName, 'EventStudent');
@@ -164,7 +176,11 @@ try {
     assert.deepEqual(JSON.parse(history.data), { preserved: true });
   });
   await check('different Firebase UID is rejected', async () => {
-    withDb(db => db.prepare('DELETE FROM teachers WHERE username = ?').run(TEACHER_EMAIL));
+    withDb(db => {
+      db.prepare('DELETE FROM enrollments WHERE class_id IN (SELECT id FROM classrooms WHERE teacher_id IN (SELECT id FROM teachers WHERE username = ?))').run(TEACHER_EMAIL);
+      db.prepare('DELETE FROM classrooms WHERE teacher_id IN (SELECT id FROM teachers WHERE username = ?)').run(TEACHER_EMAIL);
+      db.prepare('DELETE FROM teachers WHERE username = ?').run(TEACHER_EMAIL);
+    });
     const response = await api('/api/teacher/me', { token: makeToken({ uid: 'another-uid' }) });
     assert.equal(response.status, 401);
     assert.equal(withDb(db => db.prepare('SELECT COUNT(*) AS count FROM teachers').get().count), 0);
